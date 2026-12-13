@@ -199,40 +199,21 @@
       font-weight: 900;
       color: #fff;
       flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .app-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
     }
 
     .app-icon.soon {
       background: linear-gradient(135deg, #4b4363, #2a243d);
       color: var(--accent);
     }
-
-    .app-icon.dna {
-      background: linear-gradient(135deg, #00b4db, #0083b0);
-      font-size: 1.05rem;
-      letter-spacing: 0.5px;
-    }
-<!-- DNA Atletik Akademi Kartı -->
-        <article class="card">
-          <div>
-            <div class="app-header">
-              <div class="app-icon dna">DNA</div>
-              <div>
-                <div class="app-title">DNA Atletik Akademi</div>
-                <div class="app-tag">Spor & Performans • Android & iOS</div>
-              </div>
-            </div>
-            <p>
-              DNA Atletik Akademi üyeleri ve antrenörleri için özel olarak geliştirilen
-              resmi mobil uygulama. Kişiselleştirilmiş antrenman, ders programı, ölçüm
-              raporları ve performans takibi tek yerde.
-            </p>
-          </div>
-          <div class="card-links">
-            <a href="https://play.google.com/store/apps/details?id=com.elemozkan.dna_atletik_akademi" target="_blank">Google Play →</a>
-            <a href="https://apps.apple.com/us/app/dna-atletik-akademi/id6798776095" target="_blank">App Store →</a>
-          </div>
-        </article>
-    
 
     .app-title {
       font-size: 1.25rem;
@@ -253,7 +234,7 @@
 
     .card-links {
       display: flex;
-      gap: 10px;
+      gap: 12px;
       flex-wrap: wrap;
       padding-top: 12px;
       border-top: 1px solid var(--border);
@@ -332,11 +313,37 @@
     <section id="uygulamalar">
       <h2 class="section-title">Uygulamalarım</h2>
       <div class="apps-grid">
+        <!-- DNA Atletik Akademi Kartı -->
+        <article class="card">
+          <div>
+            <div class="app-header">
+              <div class="app-icon">
+                <img src="dna-logo.png" alt="DNA Atletik Akademi Logo" />
+              </div>
+              <div>
+                <div class="app-title">DNA Atletik Akademi</div>
+                <div class="app-tag">Spor & Performans • Android & iOS</div>
+              </div>
+            </div>
+            <p>
+              DNA Atletik Akademi üyeleri ve antrenörleri için özel olarak geliştirilen
+              resmi mobil uygulama. Kişiselleştirilmiş antrenman, ders programı, ölçüm
+              raporları ve performans takibi tek yerde.
+            </p>
+          </div>
+          <div class="card-links">
+            <a href="https://play.google.com/store/apps/details?id=com.elemozkan.dna_atletik_akademi" target="_blank">Google Play →</a>
+            <a href="https://apps.apple.com/us/app/dna-atletik-akademi/id6798776095" target="_blank">App Store →</a>
+          </div>
+        </article>
+
         <!-- LingoLoop Kartı -->
         <article class="card">
           <div>
             <div class="app-header">
-              <div class="app-icon">L</div>
+              <div class="app-icon">
+                <img src="lingoloop-logo.png" alt="LingoLoop Logo" />
+              </div>
               <div>
                 <div class="app-title">LingoLoop</div>
                 <div class="app-tag">Kelime Bulmaca • Android</div>
@@ -382,6 +389,7 @@
         <span class="skill-pill">Flutter</span>
         <span class="skill-pill">Dart</span>
         <span class="skill-pill">Android (Google Play)</span>
+        <span class="skill-pill">iOS (App Store)</span>
         <span class="skill-pill">Google AdMob</span>
         <span class="skill-pill">UI / UX Tasarım</span>
       </div>
