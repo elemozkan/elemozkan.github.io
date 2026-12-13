@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elem Özkan | Mobil Uygulama & Oyun Geliştirici</title>
+  <style>
+    :root {
+      --bg: #0f0b1e;
+      --surface: #1a1433;
+      --surface-light: #251d47;
+      --primary: #7c4dff;
+      --accent: #ffd54f;
+      --green: #2ecc71;
+      --text: #f4f3fa;
+      --muted: #a9a2c4;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #231651 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 72px 0 56px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(124, 77, 255, 0.18);
+      color: #c5b3ff;
+      border: 1px solid rgba(124, 77, 255, 0.4);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.1rem);
+      font-weight: 900;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: transform 0.15s, opacity 0.15s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), #5b2eff);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: var(--surface-light);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    /* Sections */
+    section {
+      padding: 40px 0;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      font-weight: 800;
+      margin-bottom: 24px;
+    }
+
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .card:hover {
+      border-color: rgba(124, 77, 255, 0.5);
+      transform: translateY(-3px);
+    }
+
+    .app-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .app-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #2ecc71, #1b7930);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .app-icon.soon {
+      background: linear-gradient(135deg, #4b4363, #2a243d);
+      color: var(--accent);
+    }
+
+    .app-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+    }
+
+    .app-tag {
+      font-size: 0.8rem;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+
+    .card-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .card-links a {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #c5b3ff;
+      text-decoration: none;
+    }
+
+    .card-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Tech Stack */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 48px;
+      padding: 28px 0;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: var(--text);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">Elem<span>Özkan</span></a>
+      <nav class="nav-links">
+        <a href="#uygulamalar">Uygulamalar</a>
+        <a href="#teknolojiler">Teknolojiler</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge">Mobil Uygulama & Oyun Geliştirici</div>
+      <h1>Eğlenceli ve Akıcı Mobil Deneyimler Geliştiriyorum</h1>
+      <p>
+        Flutter ile Android ve iOS platformları için modern, hızlı ve kullanıcı dostu
+        kelime oyunları ile mobil uygulamalar üretiyorum.
+      </p>
+      <div class="btn-group">
+        <a href="#uygulamalar" class="btn btn-primary">Uygulamalarımı İncele</a>
+        <a href="https://github.com/elemozkan" target="_blank" class="btn btn-secondary">GitHub Profili</a>
+      </div>
+    </section>
+
+    <section id="uygulamalar">
+      <h2 class="section-title">Uygulamalarım</h2>
+      <div class="apps-grid">
+        <!-- LingoLoop Kartı -->
+        <article class="card">
+          <div>
+            <div class="app-header">
+              <div class="app-icon">L</div>
+              <div>
+                <div class="app-title">LingoLoop</div>
+                <div class="app-tag">Kelime Bulmaca • Android</div>
+              </div>
+            </div>
+            <p>
+              4, 5 ve 6 harfli Türkçe ve İngilizce kelimelerle zihnini test et!
+              TDK sözlük anlamları, kademeli zorluk seviyeleri ve akıcı oynanışıyla
+              hem eğlen hem kelime dağarcığını geliştir.
+            </p>
+          </div>
+          <div class="card-links">
+            <a href="https://play.google.com/store/apps/details?id=com.elemozkan.lingoloop" target="_blank">Google Play'de Görüntüle →</a>
+            <a href="https://elemozkan.github.io/lingoloop-privacy/" target="_blank">Gizlilik Politikası</a>
+          </div>
+        </article>
+
+        <!-- Gelecek Projeler Kartı -->
+        <article class="card">
+          <div>
+            <div class="app-header">
+              <div class="app-icon soon">+</div>
+              <div>
+                <div class="app-title">Yeni Projeler Yakında</div>
+                <div class="app-tag">Geliştirme Aşamasında</div>
+              </div>
+            </div>
+            <p>
+              Yeni mobil oyunlar ve günlük hayatı kolaylaştıran uygulamalar üzerinde
+              çalışıyorum. Yayınlanan tüm yeni projeler burada yer alacak.
+            </p>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/elemozkan" target="_blank">Geliştirmeleri Takip Et →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="teknolojiler">
+      <h2 class="section-title">Kullandığım Teknolojiler</h2>
+      <div class="skills">
+        <span class="skill-pill">Flutter</span>
+        <span class="skill-pill">Dart</span>
+        <span class="skill-pill">Android (Google Play)</span>
+        <span class="skill-pill">Google AdMob</span>
+        <span class="skill-pill">UI / UX Tasarım</span>
+      </div>
+    </section>
+  </main>
+
+  <footer id="iletisim">
+    <div class="container">
+      <p>İletişim & Destek: <a href="mailto:elemozkan17@gmail.com">elemozkan17@gmail.com</a></p>
+      <p style="margin-top: 6px;">© 2026 Elem Özkan. Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+</body>
+</html>
