@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Elem Özkan — Mobil Uygulama Geliştirici</title>
+  <title>Elem Özkan — Mobil &amp; Masaüstü Yazılım Geliştirici</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -40,7 +40,7 @@
     }
 
     .container {
-      max-width: 920px;
+      max-width: 960px;
       margin: 0 auto;
       padding: 0 24px;
     }
@@ -107,13 +107,13 @@
       font-weight: 700;
       letter-spacing: -0.03em;
       line-height: 1.15;
-      max-width: 680px;
+      max-width: 700px;
       margin-bottom: 20px;
       color: var(--text);
     }
 
     .hero p {
-      max-width: 580px;
+      max-width: 600px;
       color: var(--text-secondary);
       font-size: 1.05rem;
       margin-bottom: 32px;
@@ -183,10 +183,10 @@
       color: var(--text-muted);
     }
 
-    /* Apps Grid */
+    /* Projects Grid */
     .apps-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 24px;
     }
 
@@ -221,6 +221,12 @@
       background-color: var(--bg-subtle);
       overflow: hidden;
       flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text);
     }
 
     .app-icon img {
@@ -335,7 +341,7 @@
     <div class="container nav">
       <a href="#" class="brand">Elem Özkan</a>
       <nav class="nav-links">
-        <a href="#uygulamalar">Uygulamalar</a>
+        <a href="#projeler">Projeler</a>
         <a href="#teknolojiler">Teknolojiler</a>
         <a href="#iletisim">İletişim</a>
       </nav>
@@ -344,23 +350,23 @@
 
   <main class="container">
     <section class="hero">
-      <div class="eyebrow">Mobil Uygulama Geliştirici</div>
-      <h1>Android ve iOS için yalın, hızlı ve işlevsel mobil uygulamalar.</h1>
+      <div class="eyebrow">Mobil &amp; Masaüstü Yazılım Geliştirici</div>
+      <h1>Android, iOS ve Windows için yalın, hızlı ve işlevsel yazılımlar.</h1>
       <p>
-        Flutter ve Dart kullanarak spor, eğitim ve oyun alanlarında modern mobil
-        ürünler tasarlıyor ve yayınlıyorum.
+        Flutter, Dart ve C# kullanarak kurumsal iş süreçleri, spor, eğitim ve oyun
+        alanlarında modern mobil ve masaüstü uygulamalar geliştiriyorum.
       </p>
       <div class="actions">
-        <a href="#uygulamalar" class="btn btn-primary">Uygulamaları İncele</a>
+        <a href="#projeler" class="btn btn-primary">Projeleri İncele</a>
         <a href="https://github.com/elemozkan" target="_blank" class="btn btn-secondary">GitHub</a>
         <a href="mailto:elemozkan17@gmail.com" class="btn btn-secondary">İletişime Geç</a>
       </div>
     </section>
 
-    <section id="uygulamalar">
+    <section id="projeler">
       <div class="section-header">
-        <h2 class="section-title">Yayınlanan Uygulamalar</h2>
-        <p class="section-subtitle">Google Play ve App Store üzerinde yer alan projeler.</p>
+        <h2 class="section-title">Projelerim</h2>
+        <p class="section-subtitle">Yayınlanan mobil uygulamalar ve masaüstü yazılımlar.</p>
       </div>
 
       <div class="apps-grid">
@@ -411,6 +417,30 @@
             <a href="https://elemozkan.github.io/lingoloop-privacy/" target="_blank">Gizlilik Politikası</a>
           </div>
         </article>
+
+        <!-- NexaERP -->
+        <article class="card">
+          <div>
+            <div class="app-top">
+              <div class="app-icon">
+                <img src="nexaerp-logo.png" alt="NexaERP" />
+              </div>
+              <div>
+                <div class="app-title">NexaERP</div>
+                <div class="app-meta">Kurumsal Kaynak Planlama • C# Masaüstü</div>
+              </div>
+            </div>
+            <p>
+              C# ile geliştirilen Windows masaüstü ERP yazılımı. İşletmelerin
+              stok, cari hesap, fatura ve operasyonel süreçlerini tek merkezden
+              hızlı ve düzenli şekilde yönetmesini sağlar.
+            </p>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/elemozkan" target="_blank">GitHub'da İncele ↗</a>
+            <a href="mailto:elemozkan17@gmail.com?subject=NexaERP%20Hakk%C4%B1nda">Detaylı Bilgi</a>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -422,6 +452,8 @@
       <div class="skills">
         <span class="skill-pill">Flutter</span>
         <span class="skill-pill">Dart</span>
+        <span class="skill-pill">C#</span>
+        <span class="skill-pill">.NET (Masaüstü)</span>
         <span class="skill-pill">Android (Google Play)</span>
         <span class="skill-pill">iOS (App Store)</span>
         <span class="skill-pill">Google AdMob</span>
