@@ -3,28 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Elem Özkan — Mobil &amp; Masaüstü Yazılım Geliştirici</title>
-
-  <!-- SEO & Meta Etiketleri -->
-  <meta name="description" content="Elem Özkan — Flutter, Dart ve C# ile Android, iOS ve Windows için yalın, hızlı ve işlevsel mobil ve masaüstü yazılımlar geliştiren yazılım geliştirici." />
+  <title>Elem Özkan — Mobil & Masaüstü Yazılım Geliştirici</title>
+  <meta name="description" content="Elem Özkan — Flutter, Dart, C#, .NET ve Python ile mobil ve masaüstü yazılım projeleri geliştiren yazılım geliştirici portföyü." />
   <meta name="author" content="Elem Özkan" />
-  <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://elemozkan.github.io/" />
 
-  <!-- Open Graph / Sosyal Medya Önizleme -->
+  <!-- Open Graph / Sosyal Medya Meta Etiketleri -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://elemozkan.github.io/" />
-  <meta property="og:title" content="Elem Özkan — Mobil &amp; Masaüstü Yazılım Geliştirici" />
-  <meta property="og:description" content="Android, iOS ve Windows için Flutter, Dart ve C# ile geliştirilen yalın, hızlı ve işlevsel yazılımlar." />
+  <meta property="og:title" content="Elem Özkan — Mobil & Masaüstü Yazılım Geliştirici" />
+  <meta property="og:description" content="Flutter, Dart, C#, .NET ve Python ile geliştirilmiş mobil uygulamalar, masaüstü yazılımları ve otomasyon araçları." />
   <meta property="og:locale" content="tr_TR" />
 
-  <!-- Inline SVG Favicon (EÖ) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Inter, -apple-system, sans-serif' font-size='26' font-weight='700' letter-spacing='-1'%3EE%C3%96%3C/text%3E%3C/svg%3E" />
+  <!-- EÖ SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Inter, system-ui, sans-serif' font-size='26' font-weight='700' letter-spacing='-1'%3EE%C3%96%3C/text%3E%3C/svg%3E" />
 
-  <!-- Font: Inter -->
+  <!-- Inter Yazı Tipi -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
 
   <style>
     :root {
@@ -34,20 +34,12 @@
       --text-secondary: #475569;
       --text-muted: #64748b;
       --border: #e2e8f0;
-      --border-hover: #cbd5e1;
       --accent: #0f172a;
-      --accent-hover: #1e293b;
       --link: #2563eb;
-      --success-bg: #f0fdf4;
-      --success-border: #bbf7d0;
-      --success-text: #166534;
-      --error-text: #b91c1c;
     }
 
     * {
       box-sizing: border-box;
-      margin: 0;
-      padding: 0;
     }
 
     html {
@@ -55,197 +47,25 @@
     }
 
     body {
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
+      -moz-osx-font-smoothing: grayscale;
     }
 
-    .container {
-      width: 100%;
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    /* Header & Navigasyon */
-    header {
-      position: sticky;
-      top: 0;
-      background: rgba(255, 255, 255, 0.94);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
-      z-index: 50;
-    }
-
-    .nav {
-      height: 68px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-    }
-
-    .brand {
-      font-size: 1.05rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: var(--text);
-      text-decoration: none;
-      white-space: nowrap;
-    }
-
-    .nav-right {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-    }
-
-    .nav-links a {
-      color: var(--text-secondary);
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 500;
-      padding: 6px 2px;
-      position: relative;
-      transition: color 0.15s ease;
-    }
-
-    .nav-links a:hover {
-      color: var(--text);
-    }
-
-    .nav-links a.active {
-      color: var(--text);
-      font-weight: 600;
-    }
-
-    .nav-links a.active::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: -2px;
-      height: 2px;
-      background-color: var(--accent);
-      border-radius: 2px;
-    }
-
-    /* Dil Seçici (TR | EN) */
-    .lang-switch {
-      display: inline-flex;
-      align-items: center;
-      background-color: var(--bg-subtle);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 2px;
-    }
-
-    .lang-btn {
-      border: none;
-      background: transparent;
-      color: var(--text-muted);
-      font-family: inherit;
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 5px 9px;
-      border-radius: 6px;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .lang-btn:hover {
-      color: var(--text);
-    }
-
-    .lang-btn.active {
-      background-color: var(--bg);
-      color: var(--text);
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
-    }
-
-    /* Mobil Menü Butonu */
-    .menu-toggle {
+    /* Sayfa Geçiş Animasyonu */
+    .view-section {
       display: none;
-      align-items: center;
-      justify-content: center;
-      width: 40px;
-      height: 40px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: var(--bg);
-      color: var(--text);
-      cursor: pointer;
-      transition: background-color 0.15s ease, border-color 0.15s ease;
+      animation: fadeIn 0.22s ease-out;
     }
 
-    .menu-toggle:hover {
-      background-color: var(--bg-subtle);
-      border-color: var(--border-hover);
-    }
-
-    /* Mobil Dropdown Menü */
-    .mobile-menu {
-      display: none;
-      border-top: 1px solid var(--border);
-      background: var(--bg);
-      padding: 12px 24px 20px;
-    }
-
-    .mobile-menu.open {
+    .view-section.active {
       display: block;
     }
 
-    .mobile-menu nav {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .mobile-menu a {
-      display: block;
-      padding: 12px 10px;
-      border-radius: 8px;
-      color: var(--text-secondary);
-      text-decoration: none;
-      font-size: 0.95rem;
-      font-weight: 500;
-      transition: background-color 0.15s ease, color 0.15s ease;
-    }
-
-    .mobile-menu a:hover,
-    .mobile-menu a.active {
-      background-color: var(--bg-subtle);
-      color: var(--text);
-      font-weight: 600;
-    }
-
-    /* Ana İçerik ve Sayfa Geçişleri */
-    main {
-      flex: 1;
-    }
-
-    .page {
-      display: none;
-    }
-
-    .page.active {
-      display: block;
-      animation: pageFadeIn 0.24s ease-out;
-    }
-
-    @keyframes pageFadeIn {
+    @keyframes fadeIn {
       from {
         opacity: 0;
         transform: translateY(6px);
@@ -256,1485 +76,852 @@
       }
     }
 
-    /* Hero Bölümü */
-    .hero {
-      padding: 84px 0 68px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .eyebrow {
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      margin-bottom: 16px;
-    }
-
-    .hero h1 {
-      font-size: clamp(2rem, 4.5vw, 2.95rem);
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      line-height: 1.16;
-      max-width: 720px;
-      margin-bottom: 20px;
-      color: var(--text);
-    }
-
-    .hero p {
-      max-width: 600px;
-      color: var(--text-secondary);
-      font-size: 1.04rem;
-      margin-bottom: 32px;
-    }
-
-    .actions {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    /* Butonlar */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 20px;
-      border-radius: 8px;
-      font-family: inherit;
-      font-size: 0.92rem;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      border: 1px solid transparent;
-      transition: all 0.15s ease;
-    }
-
-    .btn-primary {
-      background-color: var(--accent);
-      color: #ffffff;
-    }
-
-    .btn-primary:hover {
-      background-color: var(--accent-hover);
-    }
-
-    .btn-secondary {
-      background-color: var(--bg);
-      color: var(--text);
-      border-color: var(--border);
-    }
-
-    .btn-secondary:hover {
-      background-color: var(--bg-subtle);
-      border-color: var(--border-hover);
-    }
-
-    /* Bölümler */
-    .section {
-      padding: 60px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .section:last-child {
-      border-bottom: none;
-    }
-
-    .page-header {
-      padding: 56px 0 36px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .page-header h1 {
-      font-size: clamp(1.75rem, 3.5vw, 2.3rem);
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      margin-bottom: 10px;
-    }
-
-    .page-header p {
-      color: var(--text-secondary);
-      font-size: 1rem;
-      max-width: 620px;
-    }
-
-    .section-header-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      flex-wrap: wrap;
-      gap: 16px;
-      margin-bottom: 32px;
-    }
-
-    .section-header {
-      margin-bottom: 32px;
-    }
-
-    .section-title {
-      font-size: 1.35rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 6px;
-    }
-
-    .section-subtitle {
-      font-size: 0.94rem;
-      color: var(--text-muted);
-    }
-
-    .text-link {
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--link);
-      text-decoration: none;
-      white-space: nowrap;
-    }
-
-    .text-link:hover {
-      text-decoration: underline;
-    }
-
-    /* Çalışma Alanları (3 Sütunlu Minimal Grid) */
-    .focus-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
-
-    .focus-item {
-      padding-top: 16px;
-      border-top: 2px solid var(--border);
-    }
-
-    .focus-item h3 {
-      font-size: 1rem;
-      font-weight: 600;
-      margin-bottom: 8px;
-      color: var(--text);
-    }
-
-    .focus-item p {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-      line-height: 1.6;
-    }
-
-    /* Proje Kartları */
-    .apps-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 24px;
-    }
-
-    .card {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 26px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: border-color 0.15s ease, box-shadow 0.15s ease;
-    }
-
-    .card:hover {
-      border-color: var(--border-hover);
-      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
-    }
-
-    .card.hidden {
+    /* Detay Paneli Geçişi */
+    .details-panel {
       display: none;
     }
 
-    .app-top {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      margin-bottom: 16px;
-    }
-
-    .app-icon {
-      width: 54px;
-      height: 54px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background-color: var(--bg-subtle);
-      overflow: hidden;
-      flex-shrink: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-    }
-
-    .app-icon img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
+    .details-panel.open {
       display: block;
+      animation: fadeIn 0.18s ease-out;
     }
 
-    .app-icon-fallback {
-      display: none;
-      width: 100%;
-      height: 100%;
-      align-items: center;
-      justify-content: center;
-      font-weight: 700;
-      font-size: 0.92rem;
-      letter-spacing: -0.02em;
-      color: var(--text);
-      background-color: var(--bg-subtle);
-    }
-
-    .app-title {
-      font-size: 1.12rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      color: var(--text);
-    }
-
-    .app-meta {
-      font-size: 0.83rem;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    .card-desc {
-      font-size: 0.93rem;
+    /* Aktif Navigasyon Çizgisi */
+    .nav-link {
       color: var(--text-secondary);
-      margin-bottom: 18px;
-    }
-
-    .tag-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 20px;
-    }
-
-    .tag {
-      font-size: 0.78rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      background-color: var(--bg-subtle);
-      border: 1px solid var(--border);
-      padding: 3px 9px;
-      border-radius: 6px;
-    }
-
-    .card-links {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-    }
-
-    .card-links-group {
-      display: flex;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-
-    .card-links a {
-      font-size: 0.87rem;
-      font-weight: 600;
-      color: var(--link);
-      text-decoration: none;
-    }
-
-    .card-links a:hover {
-      text-decoration: underline;
-    }
-
-    .detail-toggle {
-      background: none;
-      border: none;
-      font-family: inherit;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      cursor: pointer;
-      padding: 4px 0;
       transition: color 0.15s ease;
     }
 
-    .detail-toggle:hover {
+    .nav-link:hover,
+    .nav-link.active {
       color: var(--text);
-    }
-
-    /* Genişletilebilir Proje Detay Paneli */
-    .project-details {
-      display: none;
-      margin-top: 16px;
-      padding-top: 16px;
-      border-top: 1px dashed var(--border);
-      font-size: 0.88rem;
-      color: var(--text-secondary);
-    }
-
-    .project-details.open {
-      display: block;
-      animation: pageFadeIn 0.2s ease-out;
-    }
-
-    .project-details h4 {
-      font-size: 0.84rem;
       font-weight: 600;
-      color: var(--text);
-      margin-bottom: 8px;
     }
 
-    .project-details ul {
-      padding-left: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-    }
-
-    /* Kategori Filtreleri (Projeler Sayfası) */
-    .filter-bar {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-top: 24px;
-    }
-
-    .filter-btn {
-      background-color: var(--bg);
+    /* Kategori Filtre Sekmeleri */
+    .filter-tab {
       color: var(--text-secondary);
+      background-color: transparent;
       border: 1px solid var(--border);
-      padding: 7px 14px;
-      border-radius: 8px;
-      font-family: inherit;
-      font-size: 0.86rem;
-      font-weight: 500;
-      cursor: pointer;
       transition: all 0.15s ease;
     }
 
-    .filter-btn:hover {
-      background-color: var(--bg-subtle);
-      border-color: var(--border-hover);
+    .filter-tab:hover {
+      border-color: var(--text);
       color: var(--text);
     }
 
-    .filter-btn.active {
+    .filter-tab.active {
       background-color: var(--accent);
       color: #ffffff;
       border-color: var(--accent);
-    }
-
-    /* Teknolojiler (Gruplandırılmış) */
-    .skills-groups {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
-
-    .skill-group {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px;
-    }
-
-    .skill-group h3 {
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: 12px;
-    }
-
-    .skills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .skill-pill {
-      background-color: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      padding: 6px 12px;
-      border-radius: 7px;
-      font-size: 0.85rem;
-      font-weight: 500;
-    }
-
-    /* İletişim Sayfası */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.25fr;
-      gap: 48px;
-      align-items: start;
-    }
-
-    .contact-info {
-      display: flex;
-      flex-direction: column;
-      gap: 24px;
-    }
-
-    .info-block {
-      padding-bottom: 20px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .info-block:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .info-label {
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--text-muted);
-      margin-bottom: 6px;
-    }
-
-    .info-value {
-      font-size: 0.98rem;
-      font-weight: 500;
-      color: var(--text);
-    }
-
-    .info-value a {
-      color: var(--text);
-      text-decoration: none;
-    }
-
-    .info-value a:hover {
-      color: var(--link);
-      text-decoration: underline;
-    }
-
-    .email-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .copy-btn {
-      font-family: inherit;
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-      background-color: var(--bg-subtle);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 4px 10px;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .copy-btn:hover {
-      border-color: var(--border-hover);
-      color: var(--text);
-    }
-
-    .contact-note {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-      line-height: 1.65;
-    }
-
-    /* İletişim Formu */
-    .contact-form {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-
-    .form-group {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .form-group label {
-      font-size: 0.86rem;
-      font-weight: 600;
-      color: var(--text);
-    }
-
-    .form-control {
-      width: 100%;
-      padding: 10px 13px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      font-family: inherit;
-      font-size: 0.94rem;
-      color: var(--text);
-      background-color: var(--bg);
-      transition: border-color 0.15s ease, box-shadow 0.15s ease;
-    }
-
-    .form-control:focus {
-      outline: none;
-      border-color: var(--accent);
-      box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.08);
-    }
-
-    textarea.form-control {
-      min-height: 120px;
-      resize: vertical;
-    }
-
-    .form-status {
-      display: none;
-      padding: 12px 14px;
-      border-radius: 8px;
-      font-size: 0.88rem;
-      line-height: 1.5;
-    }
-
-    .form-status.success {
-      display: block;
-      background-color: var(--success-bg);
-      border: 1px solid var(--success-border);
-      color: var(--success-text);
-    }
-
-    .form-status.error {
-      display: block;
-      background-color: #fef2f2;
-      border: 1px solid #fecaca;
-      color: var(--error-text);
-    }
-
-    /* Footer */
-    footer {
-      background-color: var(--bg-subtle);
-      border-top: 1px solid var(--border);
-      padding: 36px 0;
-      margin-top: auto;
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .footer-links a {
-      color: var(--text-secondary);
-      text-decoration: none;
-      font-weight: 500;
-      transition: color 0.15s ease;
-    }
-
-    .footer-links a:hover {
-      color: var(--text);
-    }
-
-    /* Duyarlı (Responsive) Tasarım */
-    @media (max-width: 820px) {
-      .focus-grid,
-      .skills-groups {
-        grid-template-columns: 1fr;
-      }
-
-      .contact-grid {
-        grid-template-columns: 1fr;
-        gap: 32px;
-      }
-    }
-
-    @media (max-width: 680px) {
-      .nav-links {
-        display: none;
-      }
-
-      .menu-toggle {
-        display: inline-flex;
-      }
-
-      .hero {
-        padding: 52px 0 44px;
-      }
-
-      .page-header {
-        padding: 40px 0 28px;
-      }
-
-      .section {
-        padding: 44px 0;
-      }
-
-      .apps-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .contact-form {
-        padding: 20px;
-      }
     }
   </style>
 </head>
-<body>
-  <!-- Üst Menü (Sticky Header) -->
-  <header>
-    <div class="container nav">
-      <a href="#anasayfa" class="brand" data-route="anasayfa">Elem Özkan</a>
+<body class="min-h-screen flex flex-col">
 
-      <div class="nav-right">
-        <nav class="nav-links" aria-label="Ana Menü">
-          <a href="#anasayfa" data-route="anasayfa" data-i18n="nav.home">Anasayfa</a>
-          <a href="#projeler" data-route="projeler" data-i18n="nav.projects">Projeler</a>
-          <a href="#iletisim" data-route="iletisim" data-i18n="nav.contact">İletişim</a>
-        </nav>
+  <!-- Üst Sabit Navigasyon Çubuğu -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-[var(--border)]">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Marka -->
+      <a href="#anasayfa" class="flex items-center gap-2.5 text-[var(--text)] font-semibold tracking-tight text-base">
+        <span class="w-8 h-8 rounded-lg bg-[var(--accent)] text-white text-xs font-bold flex items-center justify-center">EÖ</span>
+        <span>Elem Özkan</span>
+      </a>
 
-        <!-- TR / EN Dil Seçici -->
-        <div class="lang-switch" role="group" aria-label="Dil Seçimi">
-          <button type="button" class="lang-btn active" data-lang="tr">TR</button>
-          <button type="button" class="lang-btn" data-lang="en">EN</button>
+      <!-- Masaüstü Menü -->
+      <nav class="hidden md:flex items-center gap-7 text-sm">
+        <a href="#anasayfa" class="nav-link" data-route="anasayfa" data-i18n="nav_home">Anasayfa</a>
+        <a href="#projeler" class="nav-link" data-route="projeler" data-i18n="nav_projects">Projeler</a>
+        <a href="#iletisim" class="nav-link" data-route="iletisim" data-i18n="nav_contact">İletişim</a>
+
+        <div class="h-4 w-px bg-[var(--border)]"></div>
+
+        <!-- Dil Seçici (TR | EN) -->
+        <div class="flex items-center gap-1 text-xs font-medium" role="group" aria-label="Language switcher">
+          <button id="lang-tr" type="button" class="px-2 py-1 rounded-md transition cursor-pointer">TR</button>
+          <span class="text-[var(--text-muted)]">|</span>
+          <button id="lang-en" type="button" class="px-2 py-1 rounded-md transition cursor-pointer">EN</button>
         </div>
+      </nav>
 
-        <!-- Mobil Menü Butonu -->
-        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat" aria-expanded="false">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
+      <!-- Mobil Sağ Kontroller -->
+      <div class="flex md:hidden items-center gap-2">
+        <div class="flex items-center gap-1 text-xs font-medium mr-1">
+          <button id="lang-tr-mobile" type="button" class="px-2 py-1 rounded-md">TR</button>
+          <span class="text-[var(--text-muted)]">|</span>
+          <button id="lang-en-mobile" type="button" class="px-2 py-1 rounded-md">EN</button>
+        </div>
+        <button id="mobile-menu-btn" type="button" aria-label="Menüyü aç" class="p-2 rounded-lg border border-[var(--border)] text-[var(--text)]">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
         </button>
       </div>
     </div>
 
-    <!-- Mobil Dropdown Menü -->
-    <div class="mobile-menu" id="mobileMenu">
-      <nav aria-label="Mobil Menü">
-        <a href="#anasayfa" data-route="anasayfa" data-i18n="nav.home">Anasayfa</a>
-        <a href="#projeler" data-route="projeler" data-i18n="nav.projects">Projeler</a>
-        <a href="#iletisim" data-route="iletisim" data-i18n="nav.contact">İletişim</a>
-      </nav>
+    <!-- Mobil Açılır Menü -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-[var(--border)] bg-white">
+      <div class="max-w-5xl mx-auto px-4 py-3 flex flex-col gap-1 text-sm">
+        <a href="#anasayfa" class="nav-link py-2.5 px-2 rounded-lg" data-route="anasayfa" data-i18n="nav_home">Anasayfa</a>
+        <a href="#projeler" class="nav-link py-2.5 px-2 rounded-lg" data-route="projeler" data-i18n="nav_projects">Projeler</a>
+        <a href="#iletisim" class="nav-link py-2.5 px-2 rounded-lg" data-route="iletisim" data-i18n="nav_contact">İletişim</a>
+      </div>
     </div>
   </header>
 
-  <main>
-    <!-- ==================== SAYFA 1: ANASAYFA ==================== -->
-    <div id="page-anasayfa" class="page active">
-      <div class="container">
-        <!-- Hero -->
-        <section class="hero">
-          <div class="eyebrow" data-i18n="hero.eyebrow">Mobil &amp; Masaüstü Yazılım Geliştirici</div>
-          <h1 data-i18n="hero.title">Android, iOS ve Windows için yalın, hızlı ve işlevsel yazılımlar.</h1>
-          <p data-i18n="hero.desc">
-            Flutter, Dart ve C# kullanarak kurumsal iş süreçleri, spor, eğitim ve oyun
-            alanlarında modern mobil ve masaüstü uygulamalar geliştiriyorum.
-          </p>
-          <div class="actions">
-            <a href="#projeler" class="btn btn-primary" data-route="projeler" data-i18n="hero.btnProjects">Projeleri İncele</a>
-            <a href="https://github.com/elemozkan" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-            <a href="#iletisim" class="btn btn-secondary" data-route="iletisim" data-i18n="hero.btnContact">İletişime Geç</a>
-          </div>
-        </section>
+  <!-- Ana İçerik Alanı -->
+  <main class="flex-1 w-full max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
 
-        <!-- Öne Çıkan Projeler -->
-        <section class="section">
-          <div class="section-header-row">
+    <!-- ==================== 1. ANASAYFA ==================== -->
+    <section id="view-anasayfa" class="view-section">
+      <!-- Hero Bölümü -->
+      <div class="max-w-3xl">
+        <p class="inline-flex items-center gap-2 text-xs font-medium text-[var(--text-secondary)] bg-[var(--bg-subtle)] border border-[var(--border)] rounded-full px-3.5 py-1.5 mb-6" data-i18n="hero_badge">
+          Mobil & Masaüstü Yazılım Geliştirici
+        </p>
+
+        <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--text)] leading-tight mb-5" data-i18n="hero_title">
+          Kullanıcı odaklı mobil uygulamalar ve masaüstü yazılımları geliştiriyorum.
+        </h1>
+
+        <p class="text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed mb-8" data-i18n="hero_desc">
+          Flutter ve Dart ile Android/iOS uygulamaları; C#, .NET ve Python kullanarak kurumsal ERP sistemleri, görüntü işleme tabanlı masaüstü araçları ve medya otomasyon çözümleri üretiyorum.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="#projeler" class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-[var(--accent)] text-white text-sm font-medium hover:opacity-90 transition" data-i18n="hero_cta_projects">
+            Projeleri İncele
+          </a>
+          <a href="#iletisim" class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-white text-[var(--text)] border border-[var(--border)] text-sm font-medium hover:bg-[var(--bg-subtle)] transition" data-i18n="hero_cta_contact">
+            İletişime Geç
+          </a>
+          <a href="https://github.com/elemozkan" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--text)] transition">
+            <span>GitHub</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Öne Çıkan Projeler Önizleme -->
+      <div class="mt-16 pt-12 border-t border-[var(--border)]">
+        <div class="flex items-center justify-between mb-6">
+          <div>
+            <h2 class="text-xl font-semibold text-[var(--text)]" data-i18n="home_featured_title">Öne Çıkan Projeler</h2>
+            <p class="text-sm text-[var(--text-muted)] mt-1" data-i18n="home_featured_sub">Yayındaki mobil uygulamalar ve güncel masaüstü araçları</p>
+          </div>
+          <a href="#projeler" class="text-sm font-medium text-[var(--link)] hover:underline" data-i18n="home_view_all">
+            Tümünü Gör →
+          </a>
+        </div>
+
+        <div id="featured-projects-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <!-- JavaScript ile doldurulur -->
+        </div>
+      </div>
+
+      <!-- Teknolojiler Bölümü -->
+      <div class="mt-16 pt-12 border-t border-[var(--border)]">
+        <h2 class="text-xl font-semibold text-[var(--text)] mb-2" data-i18n="tech_title">Teknolojiler</h2>
+        <p class="text-sm text-[var(--text-muted)] mb-6" data-i18n="tech_sub">Projelerimde aktif olarak kullandığım diller, çerçeveler ve araçlar</p>
+
+        <div id="tech-list" class="flex flex-wrap gap-2.5">
+          <!-- JavaScript ile doldurulur -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. PROJELER ==================== -->
+    <section id="view-projeler" class="view-section">
+      <div class="mb-8">
+        <h1 class="text-3xl font-bold tracking-tight text-[var(--text)]" data-i18n="projects_title">Projeler</h1>
+        <p class="text-sm sm:text-base text-[var(--text-secondary)] mt-2 max-w-2xl" data-i18n="projects_sub">
+          Google Play ve App Store'da yayında olan mobil uygulamalar, masaüstü yazılımları ve açık kaynaklı araçlar.
+        </p>
+      </div>
+
+      <!-- Kategori Filtre Sekmeleri -->
+      <div id="category-tabs" class="flex flex-wrap gap-2 mb-8" role="tablist">
+        <!-- JavaScript ile doldurulur -->
+      </div>
+
+      <!-- Proje Kartları Izgarası -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- JavaScript ile doldurulur -->
+      </div>
+    </section>
+
+    <!-- ==================== 3. İLETİŞİM ==================== -->
+    <section id="view-iletisim" class="view-section">
+      <div class="mb-10">
+        <h1 class="text-3xl font-bold tracking-tight text-[var(--text)]" data-i18n="contact_title">İletişim</h1>
+        <p class="text-sm sm:text-base text-[var(--text-secondary)] mt-2 max-w-2xl" data-i18n="contact_sub">
+          Yeni projeler, iş birlikleri veya mevcut uygulamalar hakkında bilgi almak için doğrudan e-posta gönderebilir ya da aşağıdaki formu kullanabilirsiniz.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-8">
+        <!-- Sol: Doğrudan İletişim Kartları -->
+        <div class="lg:col-span-2 flex flex-col gap-4">
+          <div class="p-5 rounded-xl border border-[var(--border)] bg-[var(--bg-subtle)]">
+            <p class="text-xs font-medium uppercase tracking-wider text-[var(--text-muted)] mb-1.5" data-i18n="contact_email_label">E-posta</p>
+            <a href="mailto:elemozkan17@gmail.com" class="text-base font-semibold text-[var(--text)] hover:text-[var(--link)] transition break-all">
+              elemozkan17@gmail.com
+            </a>
+            <div class="mt-3">
+              <button id="copy-email-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-[var(--border)] text-xs font-medium text-[var(--text)] hover:bg-slate-50 transition cursor-pointer">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copy-email-text" data-i18n="contact_copy">Adresi Kopyala</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-xl border border-[var(--border)] bg-[var(--bg-subtle)]">
+            <p class="text-xs font-medium uppercase tracking-wider text-[var(--text-muted)] mb-1.5">GitHub</p>
+            <a href="https://github.com/elemozkan" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-base font-semibold text-[var(--text)] hover:text-[var(--link)] transition">
+              <span>github.com/elemozkan</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10" />
+              </svg>
+            </a>
+            <p class="text-xs text-[var(--text-muted)] mt-2" data-i18n="contact_github_desc">
+              Açık kaynaklı projeler, kaynak kodları ve güncel çalışmalar.
+            </p>
+          </div>
+        </div>
+
+        <!-- Sağ: İletişim Formu -->
+        <div class="lg:col-span-3 p-6 rounded-xl border border-[var(--border)] bg-white">
+          <form id="contact-form" novalidate class="space-y-4">
             <div>
-              <h2 class="section-title" data-i18n="home.featuredTitle">Öne Çıkan Projeler</h2>
-              <p class="section-subtitle" data-i18n="home.featuredSub">Yayınlanan mobil uygulamalar ve masaüstü yazılımlar.</p>
+              <label for="form-name" class="block text-sm font-medium text-[var(--text)] mb-1.5" data-i18n="form_name">Ad Soyad</label>
+              <input id="form-name" type="text" required class="w-full px-3.5 py-2.5 rounded-lg border border-[var(--border)] text-sm text-[var(--text)] focus:outline-none focus:border-[var(--text)] transition" />
             </div>
-            <a href="#projeler" class="text-link" data-route="projeler" data-i18n="home.viewAll">Tüm Projeleri Gör →</a>
-          </div>
 
-          <div class="apps-grid">
-            <!-- DNA Atletik Akademi (Özet Kart) -->
-            <article class="card">
-              <div>
-                <div class="app-top">
-                  <div class="app-icon">
-                    <img src="dna-logo.png" alt="DNA Atletik Akademi" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-                    <span class="app-icon-fallback">DNA</span>
-                  </div>
-                  <div>
-                    <div class="app-title">DNA Atletik Akademi</div>
-                    <div class="app-meta" data-i18n="p1.meta">Spor &amp; Performans • Android &amp; iOS</div>
-                  </div>
-                </div>
-                <p class="card-desc" data-i18n="p1.desc">
-                  DNA Atletik Akademi üyeleri ve antrenörleri için geliştirilen resmi mobil uygulama. Antrenman programları, ders takvimi, ölçüm raporları ve performans takibini tek platformda sunar.
-                </p>
-              </div>
-              <div class="card-links">
-                <div class="card-links-group">
-                  <a href="https://play.google.com/store/apps/details?id=com.elemozkan.dna_atletik_akademi" target="_blank" rel="noopener noreferrer">Google Play ↗</a>
-                  <a href="https://apps.apple.com/us/app/dna-atletik-akademi/id6798776095" target="_blank" rel="noopener noreferrer">App Store ↗</a>
-                </div>
-              </div>
-            </article>
-
-            <!-- LingoLoop (Özet Kart) -->
-            <article class="card">
-              <div>
-                <div class="app-top">
-                  <div class="app-icon">
-                    <img src="lingoloop-logo.png" alt="LingoLoop" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-                    <span class="app-icon-fallback">LL</span>
-                  </div>
-                  <div>
-                    <div class="app-title">LingoLoop</div>
-                    <div class="app-meta" data-i18n="p2.meta">Kelime Bulmaca • Android</div>
-                  </div>
-                </div>
-                <p class="card-desc" data-i18n="p2.desc">
-                  4, 5 ve 6 harfli Türkçe ve İngilizce kelimelerle günlük zihin egzersizi. TDK sözlük anlamları ve kademeli zorluk seviyeleriyle akıcı bir kelime oyunu deneyimi.
-                </p>
-              </div>
-              <div class="card-links">
-                <div class="card-links-group">
-                  <a href="https://play.google.com/store/apps/details?id=com.elemozkan.lingoloop" target="_blank" rel="noopener noreferrer">Google Play ↗</a>
-                  <a href="https://elemozkan.github.io/lingoloop-privacy/" target="_blank" rel="noopener noreferrer" data-i18n="p2.privacy">Gizlilik Politikası</a>
-                </div>
-              </div>
-            </article>
-
-            <!-- NexaERP (Özet Kart) -->
-            <article class="card">
-              <div>
-                <div class="app-top">
-                  <div class="app-icon">
-                    <img src="nexaerp-logo.png" alt="NexaERP" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-                    <span class="app-icon-fallback">ERP</span>
-                  </div>
-                  <div>
-                    <div class="app-title">NexaERP</div>
-                    <div class="app-meta" data-i18n="p3.meta">Kurumsal Kaynak Planlama • C# Masaüstü</div>
-                  </div>
-                </div>
-                <p class="card-desc" data-i18n="p3.desc">
-                  C# ile geliştirilen Windows masaüstü ERP yazılımı. İşletmelerin stok, cari hesap, fatura ve operasyonel süreçlerini tek merkezden hızlı ve düzenli şekilde yönetmesini sağlar.
-                </p>
-              </div>
-              <div class="card-links">
-                <div class="card-links-group">
-                  <a href="https://github.com/elemozkan" target="_blank" rel="noopener noreferrer" data-i18n="p3.github">GitHub'da İncele ↗</a>
-                  <a href="#iletisim" data-route="iletisim" data-i18n="p3.info">Detaylı Bilgi</a>
-                </div>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <!-- Çalışma Alanları -->
-        <section class="section">
-          <div class="section-header">
-            <h2 class="section-title" data-i18n="focus.title">Çalışma Alanları</h2>
-            <p class="section-subtitle" data-i18n="focus.sub">Ürün geliştirme sürecinde odaklandığım temel başlıklar.</p>
-          </div>
-          <div class="focus-grid">
-            <div class="focus-item">
-              <h3 data-i18n="focus.item1Title">Mobil Uygulamalar</h3>
-              <p data-i18n="focus.item1Desc">Flutter ve Dart ile Android ve iOS platformları için tek kod tabanından akıcı, mağaza standartlarına uygun uygulamalar.</p>
+            <div>
+              <label for="form-subject" class="block text-sm font-medium text-[var(--text)] mb-1.5" data-i18n="form_subject">Konu</label>
+              <input id="form-subject" type="text" required class="w-full px-3.5 py-2.5 rounded-lg border border-[var(--border)] text-sm text-[var(--text)] focus:outline-none focus:border-[var(--text)] transition" />
             </div>
-            <div class="focus-item">
-              <h3 data-i18n="focus.item2Title">Masaüstü Yazılımlar</h3>
-              <p data-i18n="focus.item2Desc">C# ve .NET altyapısıyla işletmelerin günlük operasyonlarını hızlandıran, kararlı ve yönetilebilir Windows yazılımları.</p>
-            </div>
-            <div class="focus-item">
-              <h3 data-i18n="focus.item3Title">Performans &amp; Sürdürülebilirlik</h3>
-              <p data-i18n="focus.item3Desc">Gereksiz karmaşıklıktan uzak, okunabilir kod mimarisi, hızlı açılış süreleri ve uzun vadede bakımı kolay sistemler.</p>
-            </div>
-          </div>
-        </section>
 
-        <!-- Teknolojiler & Yetkinlikler -->
-        <section class="section">
-          <div class="section-header">
-            <h2 class="section-title" data-i18n="tech.title">Teknolojiler &amp; Yetkinlikler</h2>
-            <p class="section-subtitle" data-i18n="tech.sub">Uygulama geliştirme süreçlerinde aktif kullandığım araçlar.</p>
-          </div>
-
-          <div class="skills-groups">
-            <div class="skill-group">
-              <h3 data-i18n="tech.g1">Mobil Geliştirme</h3>
-              <div class="skills">
-                <span class="skill-pill">Flutter</span>
-                <span class="skill-pill">Dart</span>
-                <span class="skill-pill">Android (Google Play)</span>
-                <span class="skill-pill">iOS (App Store)</span>
-              </div>
+            <div>
+              <label for="form-message" class="block text-sm font-medium text-[var(--text)] mb-1.5" data-i18n="form_message">Mesaj</label>
+              <textarea id="form-message" rows="4" required class="w-full px-3.5 py-2.5 rounded-lg border border-[var(--border)] text-sm text-[var(--text)] focus:outline-none focus:border-[var(--text)] transition resize-y"></textarea>
             </div>
-            <div class="skill-group">
-              <h3 data-i18n="tech.g2">Masaüstü &amp; Kurumsal</h3>
-              <div class="skills">
-                <span class="skill-pill">C#</span>
-                <span class="skill-pill" data-i18n="tech.dotnet">.NET (Masaüstü)</span>
-                <span class="skill-pill">Windows Forms / WPF</span>
-              </div>
-            </div>
-            <div class="skill-group">
-              <h3 data-i18n="tech.g3">Ürün &amp; Araçlar</h3>
-              <div class="skills">
-                <span class="skill-pill">Google AdMob</span>
-                <span class="skill-pill" data-i18n="tech.uiux">UI / UX Tasarım</span>
-                <span class="skill-pill">Git &amp; GitHub</span>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-    </div>
 
-    <!-- ==================== SAYFA 2: PROJELER ==================== -->
-    <div id="page-projeler" class="page">
-      <div class="container">
-        <div class="page-header">
-          <h1 data-i18n="projects.title">Projeler</h1>
-          <p data-i18n="projects.sub">Yayınladığım mobil uygulamalar ve kurumsal masaüstü yazılımlar. Kategoriye göre filtreleyebilir veya proje detaylarını inceleyebilirsiniz.</p>
+            <div id="form-feedback" class="hidden text-sm px-3.5 py-2.5 rounded-lg"></div>
 
-          <div class="filter-bar" role="group" aria-label="Proje Kategorileri">
-            <button type="button" class="filter-btn active" data-filter="all" data-i18n="projects.filterAll">Tümü (3)</button>
-            <button type="button" class="filter-btn" data-filter="mobile" data-i18n="projects.filterMobile">Mobil (2)</button>
-            <button type="button" class="filter-btn" data-filter="desktop" data-i18n="projects.filterDesktop">Masaüstü (1)</button>
-          </div>
+            <button type="submit" class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-[var(--accent)] text-white text-sm font-medium hover:opacity-90 transition cursor-pointer" data-i18n="form_submit">
+              E-posta Uygulamasında Aç
+            </button>
+          </form>
         </div>
-
-        <section class="section">
-          <div class="apps-grid" id="projectsList">
-            <!-- DNA Atletik Akademi -->
-            <article class="card project-card" data-category="mobile">
-              <div>
-                <div class="app-top">
-                  <div class="app-icon">
-                    <img src="dna-logo.png" alt="DNA Atletik Akademi" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-                    <span class="app-icon-fallback">DNA</span>
-                  </div>
-                  <div>
-                    <div class="app-title">DNA Atletik Akademi</div>
-                    <div class="app-meta" data-i18n="p1.meta">Spor &amp; Performans • Android &amp; iOS</div>
-                  </div>
-                </div>
-                <p class="card-desc" data-i18n="p1.desc">
-                  DNA Atletik Akademi üyeleri ve antrenörleri için geliştirilen resmi mobil uygulama. Antrenman programları, ders takvimi, ölçüm raporları ve performans takibini tek platformda sunar.
-                </p>
-                <div class="tag-list">
-                  <span class="tag">Flutter</span>
-                  <span class="tag">Dart</span>
-                  <span class="tag">Android</span>
-                  <span class="tag">iOS</span>
-                </div>
-              </div>
-              <div>
-                <div class="card-links">
-                  <div class="card-links-group">
-                    <a href="https://play.google.com/store/apps/details?id=com.elemozkan.dna_atletik_akademi" target="_blank" rel="noopener noreferrer">Google Play ↗</a>
-                    <a href="https://apps.apple.com/us/app/dna-atletik-akademi/id6798776095" target="_blank" rel="noopener noreferrer">App Store ↗</a>
-                  </div>
-                  <button type="button" class="detail-toggle" data-target="detail-dna" data-i18n="projects.detailsBtn">Detaylar</button>
-                </div>
-                <div class="project-details" id="detail-dna">
-                  <h4 data-i18n="projects.highlights">Öne Çıkan Özellikler</h4>
-                  <ul>
-                    <li data-i18n="p1.f1">Üye ve antrenör rolleri için ayrı yönetim ekranları</li>
-                    <li data-i18n="p1.f2">Kişiselleştirilmiş antrenman programları ve ders takvimi</li>
-                    <li data-i18n="p1.f3">Periyodik ölçüm raporları ve gelişim grafikleri</li>
-                  </ul>
-                </div>
-              </div>
-            </article>
-
-            <!-- LingoLoop -->
-            <article class="card project-card" data-category="mobile">
-              <div>
-                <div class="app-top">
-                  <div class="app-icon">
-                    <img src="lingoloop-logo.png" alt="LingoLoop" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-                    <span class="app-icon-fallback">LL</span>
-                  </div>
-                  <div>
-                    <div class="app-title">LingoLoop</div>
-                    <div class="app-meta" data-i18n="p2.meta">Kelime Bulmaca • Android</div>
-                  </div>
-                </div>
-                <p class="card-desc" data-i18n="p2.desc">
-                  4, 5 ve 6 harfli Türkçe ve İngilizce kelimelerle günlük zihin egzersizi. TDK sözlük anlamları ve kademeli zorluk seviyeleriyle akıcı bir kelime oyunu deneyimi.
-                </p>
-                <div class="tag-list">
-                  <span class="tag">Flutter</span>
-                  <span class="tag">Dart</span>
-                  <span class="tag">Google AdMob</span>
-                  <span class="tag">Android</span>
-                </div>
-              </div>
-              <div>
-                <div class="card-links">
-                  <div class="card-links-group">
-                    <a href="https://play.google.com/store/apps/details?id=com.elemozkan.lingoloop" target="_blank" rel="noopener noreferrer">Google Play ↗</a>
-                    <a href="https://elemozkan.github.io/lingoloop-privacy/" target="_blank" rel="noopener noreferrer" data-i18n="p2.privacy">Gizlilik Politikası</a>
-                  </div>
-                  <button type="button" class="detail-toggle" data-target="detail-lingo" data-i18n="projects.detailsBtn">Detaylar</button>
-                </div>
-                <div class="project-details" id="detail-lingo">
-                  <h4 data-i18n="projects.highlights">Öne Çıkan Özellikler</h4>
-                  <ul>
-                    <li data-i18n="p2.f1">4, 5 ve 6 harfli çift dilli (TR / EN) kelime havuzu</li>
-                    <li data-i18n="p2.f2">Her kelime için TDK sözlük anlamı görüntüleme</li>
-                    <li data-i18n="p2.f3">Kademeli zorluk seviyeleri ve günlük oyun akışı</li>
-                  </ul>
-                </div>
-              </div>
-            </article>
-
-            <!-- NexaERP -->
-            <article class="card project-card" data-category="desktop">
-              <div>
-                <div class="app-top">
-                  <div class="app-icon">
-                    <img src="nexaerp-logo.png" alt="NexaERP" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-                    <span class="app-icon-fallback">ERP</span>
-                  </div>
-                  <div>
-                    <div class="app-title">NexaERP</div>
-                    <div class="app-meta" data-i18n="p3.meta">Kurumsal Kaynak Planlama • C# Masaüstü</div>
-                  </div>
-                </div>
-                <p class="card-desc" data-i18n="p3.desc">
-                  C# ile geliştirilen Windows masaüstü ERP yazılımı. İşletmelerin stok, cari hesap, fatura ve operasyonel süreçlerini tek merkezden hızlı ve düzenli şekilde yönetmesini sağlar.
-                </p>
-                <div class="tag-list">
-                  <span class="tag">C#</span>
-                  <span class="tag">.NET</span>
-                  <span class="tag" data-i18n="p3.tagDesktop">Windows Masaüstü</span>
-                </div>
-              </div>
-              <div>
-                <div class="card-links">
-                  <div class="card-links-group">
-                    <a href="https://github.com/elemozkan" target="_blank" rel="noopener noreferrer" data-i18n="p3.github">GitHub'da İncele ↗</a>
-                    <a href="mailto:elemozkan17@gmail.com?subject=NexaERP%20Hakk%C4%B1nda" data-i18n="p3.info">Detaylı Bilgi</a>
-                  </div>
-                  <button type="button" class="detail-toggle" data-target="detail-erp" data-i18n="projects.detailsBtn">Detaylar</button>
-                </div>
-                <div class="project-details" id="detail-erp">
-                  <h4 data-i18n="projects.highlights">Öne Çıkan Özellikler</h4>
-                  <ul>
-                    <li data-i18n="p3.f1">Stok hareketleri, ürün kartları ve depo takibi</li>
-                    <li data-i18n="p3.f2">Cari hesap yönetimi, tahsilat ve fatura kayıtları</li>
-                    <li data-i18n="p3.f3">Hızlı arama ve düzenli raporlama arayüzü</li>
-                  </ul>
-                </div>
-              </div>
-            </article>
-          </div>
-        </section>
       </div>
-    </div>
-
-    <!-- ==================== SAYFA 3: İLETİŞİM ==================== -->
-    <div id="page-iletisim" class="page">
-      <div class="container">
-        <div class="page-header">
-          <h1 data-i18n="contact.title">İletişim</h1>
-          <p data-i18n="contact.sub">Yeni bir proje, iş birliği veya uygulamalarım hakkında sorularınız için doğrudan ulaşabilirsiniz.</p>
-        </div>
-
-        <section class="section">
-          <div class="contact-grid">
-            <!-- Sol Sütun: Doğrudan İletişim Bilgileri -->
-            <div class="contact-info">
-              <div class="info-block">
-                <div class="info-label" data-i18n="contact.emailLabel">E-posta</div>
-                <div class="email-row">
-                  <span class="info-value">
-                    <a href="mailto:elemozkan17@gmail.com">elemozkan17@gmail.com</a>
-                  </span>
-                  <button type="button" class="copy-btn" id="copyEmailBtn" data-i18n="contact.copy">Kopyala</button>
-                </div>
-              </div>
-
-              <div class="info-block">
-                <div class="info-label">GitHub</div>
-                <div class="info-value">
-                  <a href="https://github.com/elemozkan" target="_blank" rel="noopener noreferrer">github.com/elemozkan ↗</a>
-                </div>
-              </div>
-
-              <div class="info-block">
-                <div class="info-label" data-i18n="contact.locationLabel">Konum</div>
-                <div class="info-value" data-i18n="contact.locationValue">Türkiye</div>
-              </div>
-
-              <div class="info-block">
-                <div class="info-label" data-i18n="contact.noteLabel">İş Birliği</div>
-                <p class="contact-note" data-i18n="contact.noteText">
-                  Mobil uygulama (Flutter / Android / iOS) veya Windows masaüstü yazılım (C# / .NET) geliştirme projeleri için müsaitlik durumumu ve detayları e-posta üzerinden görüşebiliriz.
-                </p>
-              </div>
-            </div>
-
-            <!-- Sağ Sütun: İletişim Formu -->
-            <!--
-              NOT: Statik GitHub Pages üzerinde formu doğrudan sunucusuz almak isterseniz
-              Formspree (https://formspree.io) üzerinden ücretsiz bir endpoint oluşturup
-              aşağıdaki form submit işleminde fetch() ile gönderebilirsiniz.
-              Mevcut haliyle tarayıcının varsayılan e-posta istemcisini doldurarak açar.
-            -->
-            <form class="contact-form" id="contactForm" novalidate>
-              <div class="form-group">
-                <label for="name" data-i18n="form.name">Ad Soyad</label>
-                <input type="text" id="name" name="name" class="form-control" required placeholder="Adınız ve soyadınız" data-i18n-placeholder="form.namePh" />
-              </div>
-
-              <div class="form-group">
-                <label for="email" data-i18n="form.email">E-posta</label>
-                <input type="email" id="email" name="email" class="form-control" required placeholder="ornek@eposta.com" data-i18n-placeholder="form.emailPh" />
-              </div>
-
-              <div class="form-group">
-                <label for="subject" data-i18n="form.subject">Konu</label>
-                <select id="subject" name="subject" class="form-control">
-                  <option value="Proje / İş Birliği" data-i18n="form.opt1">Proje / İş Birliği</option>
-                  <option value="Mobil Uygulama Desteği" data-i18n="form.opt2">Mobil Uygulama Desteği</option>
-                  <option value="NexaERP Hakkında" data-i18n="form.opt3">NexaERP Hakkında</option>
-                  <option value="Genel İletişim" data-i18n="form.opt4">Genel İletişim</option>
-                </select>
-              </div>
-
-              <div class="form-group">
-                <label for="message" data-i18n="form.message">Mesaj</label>
-                <textarea id="message" name="message" class="form-control" required placeholder="Projenizden veya talebinizden kısaca bahsedebilirsiniz..." data-i18n-placeholder="form.messagePh"></textarea>
-              </div>
-
-              <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
-
-              <div>
-                <button type="submit" class="btn btn-primary" data-i18n="form.submit">Mesaj Gönder</button>
-              </div>
-            </form>
-          </div>
-        </section>
-      </div>
-    </div>
+    </section>
   </main>
 
   <!-- Alt Bilgi (Footer) -->
-  <footer>
-    <div class="container footer-inner">
-      <div>© 2026 Elem Özkan</div>
-      <div class="footer-links">
-        <a href="#anasayfa" data-route="anasayfa" data-i18n="nav.home">Anasayfa</a>
-        <a href="#projeler" data-route="projeler" data-i18n="nav.projects">Projeler</a>
-        <a href="#iletisim" data-route="iletisim" data-i18n="nav.contact">İletişim</a>
-        <a href="mailto:elemozkan17@gmail.com">elemozkan17@gmail.com</a>
-        <a href="https://github.com/elemozkan" target="_blank" rel="noopener noreferrer">GitHub</a>
+  <footer class="border-t border-[var(--border)] bg-[var(--bg-subtle)] mt-auto">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-[var(--text-muted)]">
+      <p>© 2026 Elem Özkan</p>
+      <div class="flex items-center gap-5">
+        <a href="#anasayfa" class="hover:text-[var(--text)] transition" data-i18n="nav_home">Anasayfa</a>
+        <a href="#projeler" class="hover:text-[var(--text)] transition" data-i18n="nav_projects">Projeler</a>
+        <a href="#iletisim" class="hover:text-[var(--text)] transition" data-i18n="nav_contact">İletişim</a>
+        <a href="https://github.com/elemozkan" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--text)] transition">GitHub</a>
       </div>
     </div>
   </footer>
 
   <script>
-    (function () {
-      "use strict";
+    // =========================================================================
+    // ÇEVİRİLER (TR / EN)
+    // =========================================================================
+    const I18N = {
+      tr: {
+        doc_title_anasayfa: "Elem Özkan — Mobil & Masaüstü Yazılım Geliştirici",
+        doc_title_projeler: "Projeler — Elem Özkan",
+        doc_title_iletisim: "İletişim — Elem Özkan",
+        nav_home: "Anasayfa",
+        nav_projects: "Projeler",
+        nav_contact: "İletişim",
+        hero_badge: "Mobil & Masaüstü Yazılım Geliştirici",
+        hero_title: "Kullanıcı odaklı mobil uygulamalar ve masaüstü yazılımları geliştiriyorum.",
+        hero_desc: "Flutter ve Dart ile Android/iOS uygulamaları; C#, .NET ve Python kullanarak kurumsal ERP sistemleri, görüntü işleme tabanlı masaüstü araçları ve medya otomasyon çözümleri üretiyorum.",
+        hero_cta_projects: "Projeleri İncele",
+        hero_cta_contact: "İletişime Geç",
+        home_featured_title: "Öne Çıkan Projeler",
+        home_featured_sub: "Yayındaki mobil uygulamalar ve güncel masaüstü araçları",
+        home_view_all: "Tümünü Gör →",
+        tech_title: "Teknolojiler",
+        tech_sub: "Projelerimde aktif olarak kullandığım diller, çerçeveler ve araçlar",
+        projects_title: "Projeler",
+        projects_sub: "Google Play ve App Store'da yayında olan mobil uygulamalar, masaüstü yazılımları ve açık kaynaklı araçlar.",
+        cat_all: "Tümü",
+        cat_mobile: "Mobil",
+        cat_desktop: "Masaüstü",
+        cat_tools: "Araçlar",
+        btn_details: "Detaylar",
+        btn_hide_details: "Gizle",
+        contact_title: "İletişim",
+        contact_sub: "Yeni projeler, iş birlikleri veya mevcut uygulamalar hakkında bilgi almak için doğrudan e-posta gönderebilir ya da aşağıdaki formu kullanabilirsiniz.",
+        contact_email_label: "E-posta",
+        contact_copy: "Adresi Kopyala",
+        contact_copied: "Kopyalandı",
+        contact_github_desc: "Açık kaynaklı projeler, kaynak kodları ve güncel çalışmalar.",
+        form_name: "Ad Soyad",
+        form_subject: "Konu",
+        form_message: "Mesaj",
+        form_submit: "E-posta Uygulamasında Aç",
+        form_error: "Lütfen ad, konu ve mesaj alanlarının tamamını doldurun.",
+        form_success: "E-posta taslağı hazırlandı. Varsayılan posta uygulamanız açılıyor."
+      },
+      en: {
+        doc_title_anasayfa: "Elem Özkan — Mobile & Desktop Software Developer",
+        doc_title_projeler: "Projects — Elem Özkan",
+        doc_title_iletisim: "Contact — Elem Özkan",
+        nav_home: "Home",
+        nav_projects: "Projects",
+        nav_contact: "Contact",
+        hero_badge: "Mobile & Desktop Software Developer",
+        hero_title: "I build user-focused mobile applications and desktop software.",
+        hero_desc: "Developing Android/iOS applications with Flutter and Dart, alongside enterprise ERP systems, computer-vision desktop tools, and media automation utilities using C#, .NET, and Python.",
+        hero_cta_projects: "View Projects",
+        hero_cta_contact: "Get in Touch",
+        home_featured_title: "Featured Projects",
+        home_featured_sub: "Published mobile apps and recent desktop utilities",
+        home_view_all: "View All →",
+        tech_title: "Technologies",
+        tech_sub: "Languages, frameworks, and tools I actively use in production",
+        projects_title: "Projects",
+        projects_sub: "Mobile applications published on Google Play and the App Store, desktop software, and open-source tools.",
+        cat_all: "All",
+        cat_mobile: "Mobile",
+        cat_desktop: "Desktop",
+        cat_tools: "Tools",
+        btn_details: "Details",
+        btn_hide_details: "Hide",
+        contact_title: "Contact",
+        contact_sub: "Feel free to reach out directly via email or use the form below for project inquiries, collaborations, or questions about existing apps.",
+        contact_email_label: "Email",
+        contact_copy: "Copy Address",
+        contact_copied: "Copied",
+        contact_github_desc: "Open-source repositories, source code, and recent work.",
+        form_name: "Full Name",
+        form_subject: "Subject",
+        form_message: "Message",
+        form_submit: "Open in Email Client",
+        form_error: "Please fill in your name, subject, and message.",
+        form_success: "Email draft prepared. Opening your default mail client."
+      }
+    };
 
-      /* ==================== ÇEVİRİ SÖZLÜĞÜ (TR / EN) ==================== */
-      const translations = {
-        tr: {
-          "nav.home": "Anasayfa",
-          "nav.projects": "Projeler",
-          "nav.contact": "İletişim",
-          "hero.eyebrow": "Mobil & Masaüstü Yazılım Geliştirici",
-          "hero.title": "Android, iOS ve Windows için yalın, hızlı ve işlevsel yazılımlar.",
-          "hero.desc": "Flutter, Dart ve C# kullanarak kurumsal iş süreçleri, spor, eğitim ve oyun alanlarında modern mobil ve masaüstü uygulamalar geliştiriyorum.",
-          "hero.btnProjects": "Projeleri İncele",
-          "hero.btnContact": "İletişime Geç",
-          "home.featuredTitle": "Öne Çıkan Projeler",
-          "home.featuredSub": "Yayınlanan mobil uygulamalar ve masaüstü yazılımlar.",
-          "home.viewAll": "Tüm Projeleri Gör →",
-          "focus.title": "Çalışma Alanları",
-          "focus.sub": "Ürün geliştirme sürecinde odaklandığım temel başlıklar.",
-          "focus.item1Title": "Mobil Uygulamalar",
-          "focus.item1Desc": "Flutter ve Dart ile Android ve iOS platformları için tek kod tabanından akıcı, mağaza standartlarına uygun uygulamalar.",
-          "focus.item2Title": "Masaüstü Yazılımlar",
-          "focus.item2Desc": "C# ve .NET altyapısıyla işletmelerin günlük operasyonlarını hızlandıran, kararlı ve yönetilebilir Windows yazılımları.",
-          "focus.item3Title": "Performans & Sürdürülebilirlik",
-          "focus.item3Desc": "Gereksiz karmaşıklıktan uzak, okunabilir kod mimarisi, hızlı açılış süreleri ve uzun vadede bakımı kolay sistemler.",
-          "tech.title": "Teknolojiler & Yetkinlikler",
-          "tech.sub": "Uygulama geliştirme süreçlerinde aktif kullandığım araçlar.",
-          "tech.g1": "Mobil Geliştirme",
-          "tech.g2": "Masaüstü & Kurumsal",
-          "tech.g3": "Ürün & Araçlar",
-          "tech.dotnet": ".NET (Masaüstü)",
-          "tech.uiux": "UI / UX Tasarım",
-          "projects.title": "Projeler",
-          "projects.sub": "Yayınladığım mobil uygulamalar ve kurumsal masaüstü yazılımlar. Kategoriye göre filtreleyebilir veya proje detaylarını inceleyebilirsiniz.",
-          "projects.filterAll": "Tümü (3)",
-          "projects.filterMobile": "Mobil (2)",
-          "projects.filterDesktop": "Masaüstü (1)",
-          "projects.detailsBtn": "Detaylar",
-          "projects.hideDetailsBtn": "Gizle",
-          "projects.highlights": "Öne Çıkan Özellikler",
-          "p1.meta": "Spor & Performans • Android & iOS",
-          "p1.desc": "DNA Atletik Akademi üyeleri ve antrenörleri için geliştirilen resmi mobil uygulama. Antrenman programları, ders takvimi, ölçüm raporları ve performans takibini tek platformda sunar.",
-          "p1.f1": "Üye ve antrenör rolleri için ayrı yönetim ekranları",
-          "p1.f2": "Kişiselleştirilmiş antrenman programları ve ders takvimi",
-          "p1.f3": "Periyodik ölçüm raporları ve gelişim grafikleri",
-          "p2.meta": "Kelime Bulmaca • Android",
-          "p2.desc": "4, 5 ve 6 harfli Türkçe ve İngilizce kelimelerle günlük zihin egzersizi. TDK sözlük anlamları ve kademeli zorluk seviyeleriyle akıcı bir kelime oyunu deneyimi.",
-          "p2.privacy": "Gizlilik Politikası",
-          "p2.f1": "4, 5 ve 6 harfli çift dilli (TR / EN) kelime havuzu",
-          "p2.f2": "Her kelime için TDK sözlük anlamı görüntüleme",
-          "p2.f3": "Kademeli zorluk seviyeleri ve günlük oyun akışı",
-          "p3.meta": "Kurumsal Kaynak Planlama • C# Masaüstü",
-          "p3.desc": "C# ile geliştirilen Windows masaüstü ERP yazılımı. İşletmelerin stok, cari hesap, fatura ve operasyonel süreçlerini tek merkezden hızlı ve düzenli şekilde yönetmesini sağlar.",
-          "p3.tagDesktop": "Windows Masaüstü",
-          "p3.github": "GitHub'da İncele ↗",
-          "p3.info": "Detaylı Bilgi",
-          "p3.f1": "Stok hareketleri, ürün kartları ve depo takibi",
-          "p3.f2": "Cari hesap yönetimi, tahsilat ve fatura kayıtları",
-          "p3.f3": "Hızlı arama ve düzenli raporlama arayüzü",
-          "contact.title": "İletişim",
-          "contact.sub": "Yeni bir proje, iş birliği veya uygulamalarım hakkında sorularınız için doğrudan ulaşabilirsiniz.",
-          "contact.emailLabel": "E-posta",
-          "contact.copy": "Kopyala",
-          "contact.copied": "Kopyalandı",
-          "contact.locationLabel": "Konum",
-          "contact.locationValue": "Türkiye",
-          "contact.noteLabel": "İş Birliği",
-          "contact.noteText": "Mobil uygulama (Flutter / Android / iOS) veya Windows masaüstü yazılım (C# / .NET) geliştirme projeleri için müsaitlik durumumu ve detayları e-posta üzerinden görüşebiliriz.",
-          "form.name": "Ad Soyad",
-          "form.namePh": "Adınız ve soyadınız",
-          "form.email": "E-posta",
-          "form.emailPh": "ornek@eposta.com",
-          "form.subject": "Konu",
-          "form.opt1": "Proje / İş Birliği",
-          "form.opt2": "Mobil Uygulama Desteği",
-          "form.opt3": "NexaERP Hakkında",
-          "form.opt4": "Genel İletişim",
-          "form.message": "Mesaj",
-          "form.messagePh": "Projenizden veya talebinizden kısaca bahsedebilirsiniz...",
-          "form.submit": "Mesaj Gönder",
-          "form.errRequired": "Lütfen ad soyad, geçerli bir e-posta adresi ve mesaj alanlarını doldurun.",
-          "form.success": "Mesajınız e-posta istemcinizde hazırlandı. Açılmadıysa doğrudan elemozkan17@gmail.com adresine gönderebilirsiniz."
+    // =========================================================================
+    // TEKNOLOJİ LİSTESİ
+    // =========================================================================
+    const TECHNOLOGIES = {
+      tr: [
+        "Flutter", "Dart", "C#", ".NET", "Python", "PySide6",
+        "OpenCV", "Tesseract OCR", "FFmpeg", "Android", "iOS",
+        "Google AdMob", "UI / UX Tasarım"
+      ],
+      en: [
+        "Flutter", "Dart", "C#", ".NET", "Python", "PySide6",
+        "OpenCV", "Tesseract OCR", "FFmpeg", "Android", "iOS",
+        "Google AdMob", "UI / UX Design"
+      ]
+    };
+
+    // =========================================================================
+    // PROJE VERİLERİ (6 PROJE — TR & EN)
+    // =========================================================================
+    const PROJECTS = [
+      {
+        id: "dna-atletik",
+        category: "mobile",
+        featured: true,
+        logo: "dna-logo.png",
+        monogram: "DNA",
+        title: { tr: "DNA Atletik Akademi", en: "DNA Atletik Akademi" },
+        subtitle: {
+          tr: "Spor & Performans • Android & iOS",
+          en: "Sports & Performance • Android & iOS"
         },
-        en: {
-          "nav.home": "Home",
-          "nav.projects": "Projects",
-          "nav.contact": "Contact",
-          "hero.eyebrow": "Mobile & Desktop Software Developer",
-          "hero.title": "Clean, fast, and functional software for Android, iOS, and Windows.",
-          "hero.desc": "I build modern mobile and desktop applications for business workflows, sports, education, and games using Flutter, Dart, and C#.",
-          "hero.btnProjects": "View Projects",
-          "hero.btnContact": "Get in Touch",
-          "home.featuredTitle": "Featured Projects",
-          "home.featuredSub": "Published mobile applications and desktop software.",
-          "home.viewAll": "View All Projects →",
-          "focus.title": "Areas of Focus",
-          "focus.sub": "Core principles I focus on throughout software development.",
-          "focus.item1Title": "Mobile Applications",
-          "focus.item1Desc": "Smooth, store-ready Android and iOS applications built from a single codebase using Flutter and Dart.",
-          "focus.item2Title": "Desktop Software",
-          "focus.item2Desc": "Reliable and maintainable Windows applications built with C# and .NET to streamline daily business operations.",
-          "focus.item3Title": "Performance & Maintainability",
-          "focus.item3Desc": "Readable architecture free of unnecessary complexity, fast startup times, and systems built for long-term maintenance.",
-          "tech.title": "Technologies & Skills",
-          "tech.sub": "Tools and frameworks I actively use in production.",
-          "tech.g1": "Mobile Development",
-          "tech.g2": "Desktop & Enterprise",
-          "tech.g3": "Product & Tools",
-          "tech.dotnet": ".NET (Desktop)",
-          "tech.uiux": "UI / UX Design",
-          "projects.title": "Projects",
-          "projects.sub": "Published mobile apps and enterprise desktop software. Filter by category or expand details to learn more.",
-          "projects.filterAll": "All (3)",
-          "projects.filterMobile": "Mobile (2)",
-          "projects.filterDesktop": "Desktop (1)",
-          "projects.detailsBtn": "Details",
-          "projects.hideDetailsBtn": "Hide",
-          "projects.highlights": "Key Highlights",
-          "p1.meta": "Sports & Performance • Android & iOS",
-          "p1.desc": "Official mobile application built for DNA Atletik Akademi members and coaches. Combines workout plans, class schedules, measurement reports, and performance tracking in one platform.",
-          "p1.f1": "Dedicated management views for members and coaches",
-          "p1.f2": "Personalized workout programs and class schedules",
-          "p1.f3": "Periodic measurement reports and progress tracking",
-          "p2.meta": "Word Puzzle • Android",
-          "p2.desc": "Daily brain exercise with 4, 5, and 6-letter Turkish and English words. Features TDK dictionary definitions and progressive difficulty levels for a smooth word-game experience.",
-          "p2.privacy": "Privacy Policy",
-          "p2.f1": "Bilingual (TR / EN) word pool with 4, 5, and 6-letter modes",
-          "p2.f2": "Built-in TDK dictionary definitions for every word",
-          "p2.f3": "Progressive difficulty levels and daily gameplay loop",
-          "p3.meta": "Enterprise Resource Planning • C# Desktop",
-          "p3.desc": "Windows desktop ERP software developed with C#. Enables businesses to manage inventory, current accounts, invoicing, and operational workflows quickly from a single hub.",
-          "p3.tagDesktop": "Windows Desktop",
-          "p3.github": "View on GitHub ↗",
-          "p3.info": "More Info",
-          "p3.f1": "Inventory movements, product cards, and warehouse tracking",
-          "p3.f2": "Current account management, collections, and invoicing",
-          "p3.f3": "Fast search and structured reporting interface",
-          "contact.title": "Contact",
-          "contact.sub": "Feel free to reach out directly regarding a new project, collaboration, or questions about my applications.",
-          "contact.emailLabel": "Email",
-          "contact.copy": "Copy",
-          "contact.copied": "Copied",
-          "contact.locationLabel": "Location",
-          "contact.locationValue": "Turkey",
-          "contact.noteLabel": "Collaboration",
-          "contact.noteText": "Available to discuss mobile application (Flutter / Android / iOS) or Windows desktop software (C# / .NET) projects via email.",
-          "form.name": "Full Name",
-          "form.namePh": "Your full name",
-          "form.email": "Email",
-          "form.emailPh": "you@example.com",
-          "form.subject": "Subject",
-          "form.opt1": "Project / Collaboration",
-          "form.opt2": "Mobile App Support",
-          "form.opt3": "About NexaERP",
-          "form.opt4": "General Inquiry",
-          "form.message": "Message",
-          "form.messagePh": "Briefly describe your project or inquiry...",
-          "form.submit": "Send Message",
-          "form.errRequired": "Please enter your name, a valid email address, and a message.",
-          "form.success": "Your message has been prepared in your email client. If it did not open, you can email elemozkan17@gmail.com directly."
-        }
-      };
-
-      const validRoutes = ["anasayfa", "projeler", "iletisim"];
-      let currentLang = "tr";
-
-      try {
-        const savedLang = localStorage.getItem("elem_portfolio_lang");
-        if (savedLang === "en" || savedLang === "tr") {
-          currentLang = savedLang;
-        }
-      } catch (e) {
-        // localStorage erişilemezse varsayılan 'tr' kalır
-      }
-
-      /* ==================== SAYFA YÖNLENDİRME (HASH ROUTING) ==================== */
-      function getRouteFromHash() {
-        const hash = window.location.hash.replace("#", "").trim().toLowerCase();
-        return validRoutes.includes(hash) ? hash : "anasayfa";
-      }
-
-      function navigateTo(route) {
-        if (!validRoutes.includes(route)) route = "anasayfa";
-
-        // Sayfaları güncelle
-        document.querySelectorAll(".page").forEach(function (pageEl) {
-          pageEl.classList.toggle("active", pageEl.id === "page-" + route);
-        });
-
-        // Menü aktif durumlarını güncelle
-        document.querySelectorAll("[data-route]").forEach(function (linkEl) {
-          if (linkEl.classList.contains("brand")) return;
-          linkEl.classList.toggle("active", linkEl.getAttribute("data-route") === route);
-        });
-
-        // Mobil menüyü kapat
-        closeMobileMenu();
-
-        // Sayfa başına kaydır
-        window.scrollTo({ top: 0, behavior: "instant" });
-
-        // Sekme başlığını güncelle
-        updateDocumentTitle(route);
-      }
-
-      function updateDocumentTitle(route) {
-        const titles = {
-          tr: {
-            anasayfa: "Elem Özkan — Mobil & Masaüstü Yazılım Geliştirici",
-            projeler: "Projeler — Elem Özkan",
-            iletisim: "İletişim — Elem Özkan"
+        summary: {
+          tr: "Üyeler ve antrenörler için antrenman programları, ders takvimi, ölçüm raporları ve performans takibi sunan resmi mobil uygulama.",
+          en: "Official mobile app for members and trainers featuring workout programs, schedules, measurement reports, and performance tracking."
+        },
+        details: {
+          tr: "Sporcuların günlük antrenman planlarına erişmesini, vücut ölçüm gelişimlerini grafiklerle takip etmesini ve antrenörleriyle senkronize çalışmasını sağlar. Hem Google Play hem App Store üzerinde yayındadır.",
+          en: "Enables athletes to access daily workout plans, track body measurement progress, and stay synchronized with trainers. Published on both Google Play and the App Store."
+        },
+        tech: ["Flutter", "Dart", "Android", "iOS"],
+        links: [
+          {
+            label: { tr: "Google Play", en: "Google Play" },
+            url: "https://play.google.com/store/apps/details?id=com.elemozkan.dna_atletik_akademi"
           },
-          en: {
-            anasayfa: "Elem Özkan — Mobile & Desktop Software Developer",
-            projeler: "Projects — Elem Özkan",
-            iletisim: "Contact — Elem Özkan"
+          {
+            label: { tr: "App Store", en: "App Store" },
+            url: "https://apps.apple.com/us/app/dna-atletik-akademi/id6798776095"
           }
-        };
-        document.title = titles[currentLang][route] || titles[currentLang].anasayfa;
+        ]
+      },
+      {
+        id: "lingoloop",
+        category: "mobile",
+        featured: true,
+        logo: "lingoloop-logo.png",
+        monogram: "LL",
+        title: { tr: "LingoLoop", en: "LingoLoop" },
+        subtitle: {
+          tr: "Kelime Bulmaca • Android",
+          en: "Word Puzzle • Android"
+        },
+        summary: {
+          tr: "4, 5 ve 6 harfli Türkçe ve İngilizce kelimelerle günlük zihin egzersizi, TDK sözlük anlamları ve aşamalı zorluk seviyeleri.",
+          en: "Daily brain exercise with 4, 5, and 6-letter Turkish and English words, TDK dictionary meanings, and progressive difficulty."
+        },
+        details: {
+          tr: "Kelime dağarcığını geliştirmeye yönelik sade ve akıcı bir oyun deneyimi sunar. Her tahmin sonrasında TDK sözlük açıklamalarını gösterir ve Google AdMob entegrasyonu içerir.",
+          en: "Offers a clean, smooth gameplay loop designed to expand vocabulary, displaying TDK dictionary definitions after rounds with integrated Google AdMob support."
+        },
+        tech: ["Flutter", "Dart", "Google AdMob"],
+        links: [
+          {
+            label: { tr: "Google Play", en: "Google Play" },
+            url: "https://play.google.com/store/apps/details?id=com.elemozkan.lingoloop"
+          },
+          {
+            label: { tr: "Gizlilik Politikası", en: "Privacy Policy" },
+            url: "https://elemozkan.github.io/lingoloop-privacy/"
+          }
+        ]
+      },
+      {
+        id: "nexaerp",
+        category: "desktop",
+        featured: false,
+        logo: "nexaerp-logo.png",
+        monogram: "ERP",
+        title: { tr: "NexaERP", en: "NexaERP" },
+        subtitle: {
+          tr: "Kurumsal Kaynak Planlama • C# Masaüstü",
+          en: "Enterprise Resource Planning • C# Desktop"
+        },
+        summary: {
+          tr: "Stok, cari hesap, fatura ve operasyonel süreçlerin tek merkezden yönetimi için geliştirilmiş Windows masaüstü ERP yazılımı.",
+          en: "Windows desktop ERP software for managing inventory, current accounts, invoices, and operational processes from a single hub."
+        },
+        details: {
+          tr: "KOBİ ölçeğindeki işletmelerin günlük muhasebe, depo hareketleri ve faturalandırma işlemlerini hızlı ve güvenilir biçimde takip etmesi için C# ve .NET altyapısıyla tasarlandı.",
+          en: "Built with C# and .NET to help SMBs reliably track daily accounting, warehouse stock movements, and invoicing workflows."
+        },
+        tech: ["C#", ".NET", "Windows"],
+        links: [
+          {
+            label: { tr: "GitHub", en: "GitHub" },
+            url: "https://github.com/elemozkan"
+          },
+          {
+            label: { tr: "Detaylı Bilgi", en: "More Info" },
+            url: "mailto:elemozkan17@gmail.com?subject=NexaERP%20Hakk%C4%B1nda"
+          }
+        ]
+      },
+      {
+        id: "quesearch",
+        category: "desktop",
+        featured: true,
+        logo: "",
+        monogram: "QS",
+        title: { tr: "QueSearch", en: "QueSearch" },
+        subtitle: {
+          tr: "OCR Tabanlı Video Soru Arama • Python Masaüstü",
+          en: "OCR Video Question Search • Python Desktop"
+        },
+        summary: {
+          tr: "Soru fotoğraflarını yüzlerce ders ve çözüm videosu içinde OpenCV ve Türkçe Tesseract OCR ile otomatik bulan masaüstü uygulaması.",
+          en: "Desktop app that searches question photos inside hundreds of lecture/solution videos using OpenCV and Turkish Tesseract OCR."
+        },
+        details: {
+          tr: "Çoklu iş parçacıklı (QThread) arka plan taraması sayesinde arayüzü dondurmadan çalışır, dinamik benzerlik barajı uygular ve eşleşen videoları gömülü Qt video oynatıcısında doğrudan açar.",
+          en: "Runs non-blocking background scans via QThread, applies dynamic word-matching thresholds, and opens matched clips directly inside an embedded Qt video player."
+        },
+        tech: ["Python", "PySide6", "OpenCV", "Tesseract OCR"],
+        links: [
+          {
+            label: { tr: "GitHub", en: "GitHub" },
+            url: "https://github.com/elemozkan/QueSearch"
+          }
+        ]
+      },
+      {
+        id: "heic-studio",
+        category: "desktop",
+        featured: false,
+        logo: "",
+        monogram: "HS",
+        title: { tr: "HEIC Studio", en: "HEIC Studio" },
+        subtitle: {
+          tr: "Galeri Görüntüleyici & Dönüştürücü • Python Masaüstü",
+          en: "Gallery Viewer & Converter • Python Desktop"
+        },
+        summary: {
+          tr: "iPhone HEIC fotoğraf ve videoları için arka planda küçük resim yükleyen, otomatik EXIF döndürmeli ve toplu JPG/PNG dönüştürücülü medya görüntüleyici.",
+          en: "Modern desktop media viewer for iPhone HEIC photos and videos with background thumbnail loading, automatic EXIF rotation, and single/batch HEIC to JPG/PNG conversion."
+        },
+        details: {
+          tr: "Windows'ta yerel olarak açılması zor olan HEIC dosyalarını hızlıca önizleme, klavye kısayollarıyla gezme ve tek tek veya toplu olarak JPG/PNG formatına dönüştürme imkânı sunar.",
+          en: "Provides fast browsing for iPhone HEIC files on Windows with keyboard navigation, video preview support, and single or batch conversion to JPG/PNG."
+        },
+        tech: ["Python", "Tkinter", "Pillow", "OpenCV"],
+        links: [
+          {
+            label: { tr: "GitHub", en: "GitHub" },
+            url: "https://github.com/elemozkan/heic_uygulama"
+          }
+        ]
+      },
+      {
+        id: "hevc-to-mp4",
+        category: "tools",
+        featured: false,
+        logo: "",
+        monogram: "MP4",
+        title: { tr: "HEVC → MP4 Dönüştürücü", en: "HEVC → MP4 Converter" },
+        subtitle: {
+          tr: "Otomatik Video Dönüştürücü • Windows Batch & FFmpeg",
+          en: "Automated Video Converter • Windows Batch & FFmpeg"
+        },
+        summary: {
+          tr: "Klasördeki .mp4, .mkv, .mov, .avi ve .webm videolarını orijinalleri bozmadan evrensel H.264 + AAC MP4 formatına çeviren Windows otomasyon aracı.",
+          en: "Practical Windows batch automation tool that scans a folder of .mp4, .mkv, .mov, .avi, and .webm videos and converts them to universal H.264 + AAC MP4 format without altering originals."
+        },
+        details: {
+          tr: "Çift tıkla çalışan toplu iş betiği, klasördeki tüm videoları sırayla işleyerek her cihazda sorunsuz oynatılan MP4 çıktılarını ayrı bir klasörde toplar.",
+          en: "A one-click Windows batch script that processes all supported video formats sequentially and saves universally playable MP4 files into a dedicated output folder."
+        },
+        tech: ["Windows Batch", "FFmpeg", "H.264"],
+        links: [
+          {
+            label: { tr: "GitHub", en: "GitHub" },
+            url: "https://github.com/elemozkan/hevc-to-mp4-converter"
+          }
+        ]
       }
+    ];
 
-      window.addEventListener("hashchange", function () {
-        navigateTo(getRouteFromHash());
-      });
+    // =========================================================================
+    // DURUM (STATE)
+    // =========================================================================
+    let currentLang = localStorage.getItem("portfolio_lang") || "tr";
+    let currentRoute = "anasayfa";
+    let currentCategory = "all";
 
-      /* ==================== DİL DEĞİŞTİRME (TR / EN) ==================== */
-      function applyLanguage(lang) {
-        currentLang = lang;
-        document.documentElement.lang = lang;
-
-        try {
-          localStorage.setItem("elem_portfolio_lang", lang);
-        } catch (e) {
-          // Sessizce geç
-        }
-
-        // Metin içeriklerini güncelle
-        document.querySelectorAll("[data-i18n]").forEach(function (el) {
-          const key = el.getAttribute("data-i18n");
-          if (translations[lang] && translations[lang][key]) {
-            el.textContent = translations[lang][key];
-          }
-        });
-
-        // Placeholder içeriklerini güncelle
-        document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
-          const key = el.getAttribute("data-i18n-placeholder");
-          if (translations[lang] && translations[lang][key]) {
-            el.setAttribute("placeholder", translations[lang][key]);
-          }
-        });
-
-        // Dil butonlarının aktif görünümünü güncelle
-        document.querySelectorAll(".lang-btn").forEach(function (btn) {
-          btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
-        });
-
-        // Açık detay butonlarının metnini koru
-        document.querySelectorAll(".detail-toggle").forEach(function (btn) {
-          const target = document.getElementById(btn.getAttribute("data-target"));
-          if (target && target.classList.contains("open")) {
-            btn.textContent = translations[lang]["projects.hideDetailsBtn"];
-          }
-        });
-
-        updateDocumentTitle(getRouteFromHash());
+    // =========================================================================
+    // YARDIMCI FONKSİYONLAR
+    // =========================================================================
+    function createLogoMarkup(project) {
+      if (project.logo) {
+        return `
+          <div class="w-11 h-11 rounded-xl border border-[var(--border)] bg-[var(--bg-subtle)] flex items-center justify-center overflow-hidden shrink-0">
+            <img
+              src="${project.logo}"
+              alt="${project.title[currentLang]}"
+              class="w-full h-full object-cover"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <span class="hidden w-full h-full items-center justify-center text-xs font-bold tracking-tight text-[var(--text)] bg-[var(--bg-subtle)]">${project.monogram}</span>
+          </div>
+        `;
       }
+      return `
+        <div class="w-11 h-11 rounded-xl border border-[var(--border)] bg-[var(--bg-subtle)] flex items-center justify-center shrink-0 text-xs font-bold tracking-tight text-[var(--text)]">
+          ${project.monogram}
+        </div>
+      `;
+    }
 
-      document.querySelectorAll(".lang-btn").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          applyLanguage(btn.getAttribute("data-lang"));
+    // =========================================================================
+    // ANASAYFA ÖNE ÇIKANLAR & TEKNOLOJİLER
+    // =========================================================================
+    function renderHomeContent() {
+      const featuredGrid = document.getElementById("featured-projects-grid");
+      const featured = PROJECTS.filter((p) => p.featured);
+
+      featuredGrid.innerHTML = featured.map((p) => `
+        <article class="p-5 rounded-xl border border-[var(--border)] bg-white hover:border-slate-300 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-3">
+              ${createLogoMarkup(p)}
+              <div class="min-w-0">
+                <h3 class="text-sm font-semibold text-[var(--text)] truncate">${p.title[currentLang]}</h3>
+                <p class="text-xs text-[var(--text-muted)] truncate">${p.subtitle[currentLang]}</p>
+              </div>
+            </div>
+            <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-4">
+              ${p.summary[currentLang]}
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-3 border-t border-[var(--border)]">
+            ${p.tech.slice(0, 3).map((t) => `
+              <span class="text-xs px-2 py-0.5 rounded-md bg-[var(--bg-subtle)] text-[var(--text-secondary)] border border-[var(--border)]">${t}</span>
+            `).join("")}
+          </div>
+        </article>
+      `).join("");
+
+      const techList = document.getElementById("tech-list");
+      techList.innerHTML = TECHNOLOGIES[currentLang].map((item) => `
+        <span class="px-3.5 py-1.5 rounded-lg text-sm font-medium bg-[var(--bg-subtle)] text-[var(--text)] border border-[var(--border)]">
+          ${item}
+        </span>
+      `).join("");
+    }
+
+    // =========================================================================
+    // PROJELER SAYFASI FİLTRELEME & KARTLAR
+    // =========================================================================
+    function renderCategoryTabs() {
+      const tabsContainer = document.getElementById("category-tabs");
+      const categories = [
+        { key: "all", label: I18N[currentLang].cat_all },
+        { key: "mobile", label: I18N[currentLang].cat_mobile },
+        { key: "desktop", label: I18N[currentLang].cat_desktop },
+        { key: "tools", label: I18N[currentLang].cat_tools }
+      ];
+
+      tabsContainer.innerHTML = categories.map((cat) => `
+        <button
+          type="button"
+          role="tab"
+          aria-selected="${currentCategory === cat.key}"
+          data-cat="${cat.key}"
+          class="filter-tab px-4 py-1.5 rounded-lg text-sm font-medium cursor-pointer ${currentCategory === cat.key ? "active" : ""}"
+        >
+          ${cat.label}
+        </button>
+      `).join("");
+
+      tabsContainer.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentCategory = btn.getAttribute("data-cat");
+          renderCategoryTabs();
+          renderProjects();
         });
       });
+    }
 
-      /* ==================== MOBİL MENÜ ==================== */
-      const menuToggle = document.getElementById("menuToggle");
-      const mobileMenu = document.getElementById("mobileMenu");
+    function renderProjects() {
+      const grid = document.getElementById("projects-grid");
+      const filtered = currentCategory === "all"
+        ? PROJECTS
+        : PROJECTS.filter((p) => p.category === currentCategory);
 
-      function closeMobileMenu() {
-        mobileMenu.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
-      }
+      grid.innerHTML = filtered.map((p) => `
+        <article class="p-6 rounded-xl border border-[var(--border)] bg-white flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-3">
+              <div class="flex items-center gap-3 min-w-0">
+                ${createLogoMarkup(p)}
+                <div class="min-w-0">
+                  <h2 class="text-base font-semibold text-[var(--text)] leading-snug">${p.title[currentLang]}</h2>
+                  <p class="text-xs text-[var(--text-muted)] mt-0.5">${p.subtitle[currentLang]}</p>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="toggle-details-btn shrink-0 text-xs font-medium px-2.5 py-1 rounded-md border border-[var(--border)] text-[var(--text-secondary)] hover:text-[var(--text)] hover:bg-[var(--bg-subtle)] transition cursor-pointer"
+                data-target="details-${p.id}"
+              >
+                ${I18N[currentLang].btn_details}
+              </button>
+            </div>
 
-      menuToggle.addEventListener("click", function () {
-        const isOpen = mobileMenu.classList.toggle("open");
-        menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
-      });
+            <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-4">
+              ${p.summary[currentLang]}
+            </p>
 
-      /* ==================== PROJE KATEGORİ FİLTRELEME ==================== */
-      document.querySelectorAll(".filter-btn").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          const filter = btn.getAttribute("data-filter");
+            <!-- Açılır Detay Paneli -->
+            <div id="details-${p.id}" class="details-panel mb-4 p-3.5 rounded-lg bg-[var(--bg-subtle)] border border-[var(--border)] text-xs text-[var(--text-secondary)] leading-relaxed">
+              ${p.details[currentLang]}
+            </div>
 
-          document.querySelectorAll(".filter-btn").forEach(function (b) {
-            b.classList.toggle("active", b === btn);
-          });
+            <!-- Teknoloji Etiketleri -->
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              ${p.tech.map((t) => `
+                <span class="text-xs px-2.5 py-0.5 rounded-md bg-[var(--bg-subtle)] text-[var(--text-secondary)] border border-[var(--border)]">${t}</span>
+              `).join("")}
+            </div>
+          </div>
 
-          document.querySelectorAll(".project-card").forEach(function (card) {
-            const category = card.getAttribute("data-category");
-            if (filter === "all" || category === filter) {
-              card.classList.remove("hidden");
-            } else {
-              card.classList.add("hidden");
-            }
-          });
-        });
-      });
+          <!-- Bağlantılar -->
+          <div class="flex flex-wrap items-center gap-4 pt-4 border-t border-[var(--border)]">
+            ${p.links.map((link) => `
+              <a
+                href="${link.url}"
+                ${link.url.startsWith("http") ? 'target="_blank" rel="noopener noreferrer"' : ""}
+                class="inline-flex items-center gap-1 text-sm font-medium text-[var(--link)] hover:underline"
+              >
+                <span>${link.label[currentLang]}</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            `).join("")}
+          </div>
+        </article>
+      `).join("");
 
-      /* ==================== PROJE DETAY PANELİ AÇ/KAPAT ==================== */
-      document.querySelectorAll(".detail-toggle").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          const targetId = btn.getAttribute("data-target");
-          const panel = document.getElementById(targetId);
-          if (!panel) return;
-
+      // Detay aç/kapa dinleyicileri
+      grid.querySelectorAll(".toggle-details-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const panel = document.getElementById(btn.getAttribute("data-target"));
           const isOpen = panel.classList.toggle("open");
-          btn.textContent = isOpen
-            ? translations[currentLang]["projects.hideDetailsBtn"]
-            : translations[currentLang]["projects.detailsBtn"];
+          btn.textContent = isOpen ? I18N[currentLang].btn_hide_details : I18N[currentLang].btn_details;
         });
       });
+    }
 
-      /* ==================== E-POSTA KOPYALAMA ==================== */
-      const copyEmailBtn = document.getElementById("copyEmailBtn");
-      if (copyEmailBtn) {
-        copyEmailBtn.addEventListener("click", function () {
-          const email = "elemozkan17@gmail.com";
-          const tempInput = document.createElement("textarea");
-          tempInput.value = email;
-          tempInput.style.position = "fixed";
-          tempInput.style.opacity = "0";
-          document.body.appendChild(tempInput);
-          tempInput.select();
+    // =========================================================================
+    // DİL VE YÖNLENDİRME (ROUTING)
+    // =========================================================================
+    function applyLanguage(lang) {
+      currentLang = lang === "en" ? "en" : "tr";
+      localStorage.setItem("portfolio_lang", currentLang);
+      document.documentElement.lang = currentLang;
 
-          try {
-            document.execCommand("copy");
-            copyEmailBtn.textContent = translations[currentLang]["contact.copied"];
-            setTimeout(function () {
-              copyEmailBtn.textContent = translations[currentLang]["contact.copy"];
-            }, 1800);
-          } catch (e) {
-            // Kopyalama başarısız olursa sessizce geç
-          } finally {
-            document.body.removeChild(tempInput);
-          }
-        });
+      // Statik metinleri güncelle
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (I18N[currentLang][key]) {
+          el.textContent = I18N[currentLang][key];
+        }
+      });
+
+      // Dil buton stillerini güncelle
+      const activeClasses = ["bg-[var(--accent)]", "text-white"];
+      const inactiveClasses = ["text-[var(--text-secondary)]"];
+
+      ["lang-tr", "lang-tr-mobile"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.classList.remove(...activeClasses, ...inactiveClasses);
+        el.classList.add(...(currentLang === "tr" ? activeClasses : inactiveClasses));
+      });
+
+      ["lang-en", "lang-en-mobile"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.classList.remove(...activeClasses, ...inactiveClasses);
+        el.classList.add(...(currentLang === "en" ? activeClasses : inactiveClasses));
+      });
+
+      updateDocumentTitle();
+      renderHomeContent();
+      renderCategoryTabs();
+      renderProjects();
+    }
+
+    function updateDocumentTitle() {
+      const titleKey = `doc_title_${currentRoute}`;
+      document.title = I18N[currentLang][titleKey] || I18N[currentLang].doc_title_anasayfa;
+    }
+
+    function navigateToHash() {
+      const rawHash = (window.location.hash || "#anasayfa").replace("#", "").toLowerCase();
+      const validRoutes = ["anasayfa", "projeler", "iletisim"];
+      currentRoute = validRoutes.includes(rawHash) ? rawHash : "anasayfa";
+
+      document.querySelectorAll(".view-section").forEach((sec) => sec.classList.remove("active"));
+      const activeSection = document.getElementById(`view-${currentRoute}`);
+      if (activeSection) activeSection.classList.add("active");
+
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.classList.toggle("active", link.getAttribute("data-route") === currentRoute);
+      });
+
+      // Mobil menüyü kapat ve yukarı kaydır
+      document.getElementById("mobile-menu").classList.add("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      updateDocumentTitle();
+    }
+
+    // =========================================================================
+    // ETKİLEŞİMLER (KOPYALA, FORM, MOBİL MENÜ)
+    // =========================================================================
+    document.getElementById("mobile-menu-btn").addEventListener("click", () => {
+      document.getElementById("mobile-menu").classList.toggle("hidden");
+    });
+
+    ["lang-tr", "lang-tr-mobile"].forEach((id) => {
+      document.getElementById(id).addEventListener("click", () => applyLanguage("tr"));
+    });
+
+    ["lang-en", "lang-en-mobile"].forEach((id) => {
+      document.getElementById(id).addEventListener("click", () => applyLanguage("en"));
+    });
+
+    // E-posta Kopyalama (iFrame uyumlu)
+    document.getElementById("copy-email-btn").addEventListener("click", () => {
+      const email = "elemozkan17@gmail.com";
+      const tempInput = document.createElement("textarea");
+      tempInput.value = email;
+      tempInput.style.position = "fixed";
+      tempInput.style.opacity = "0";
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand("copy");
+      } catch (err) {
+        // Sessiz fallback
+      }
+      document.body.removeChild(tempInput);
+
+      const label = document.getElementById("copy-email-text");
+      label.textContent = I18N[currentLang].contact_copied;
+      setTimeout(() => {
+        label.textContent = I18N[currentLang].contact_copy;
+      }, 2000);
+    });
+
+    // İletişim Formu Doğrulama & Mailto
+    document.getElementById("contact-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("form-name").value.trim();
+      const subject = document.getElementById("form-subject").value.trim();
+      const message = document.getElementById("form-message").value.trim();
+      const feedback = document.getElementById("form-feedback");
+
+      feedback.classList.remove("hidden", "bg-red-50", "text-red-700", "border-red-200", "bg-emerald-50", "text-emerald-700", "border-emerald-200", "border");
+
+      if (!name || !subject || !message) {
+        feedback.textContent = I18N[currentLang].form_error;
+        feedback.classList.add("bg-red-50", "text-red-700", "border", "border-red-200");
+        return;
       }
 
-      /* ==================== İLETİŞİM FORMU ==================== */
-      const contactForm = document.getElementById("contactForm");
-      const formStatus = document.getElementById("formStatus");
+      const bodyText = `${message}\n\n— ${name}`;
+      const mailtoUrl = `mailto:elemozkan17@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyText)}`;
+      window.location.href = mailtoUrl;
 
-      if (contactForm) {
-        contactForm.addEventListener("submit", function (e) {
-          e.preventDefault();
+      feedback.textContent = I18N[currentLang].form_success;
+      feedback.classList.add("bg-emerald-50", "text-emerald-700", "border", "border-emerald-200");
+    });
 
-          const name = document.getElementById("name").value.trim();
-          const email = document.getElementById("email").value.trim();
-          const subject = document.getElementById("subject").value;
-          const message = document.getElementById("message").value.trim();
-          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-          if (!name || !emailRegex.test(email) || !message) {
-            formStatus.className = "form-status error";
-            formStatus.textContent = translations[currentLang]["form.errRequired"];
-            return;
-          }
-
-          const mailSubject = encodeURIComponent("[" + subject + "] " + name);
-          const mailBody = encodeURIComponent(
-            "Ad Soyad: " + name + "\n" +
-            "E-posta: " + email + "\n\n" +
-            message
-          );
-
-          window.location.href = "mailto:elemozkan17@gmail.com?subject=" + mailSubject + "&body=" + mailBody;
-
-          formStatus.className = "form-status success";
-          formStatus.textContent = translations[currentLang]["form.success"];
-          contactForm.reset();
-        });
-      }
-
-      /* ==================== BAŞLANGIÇ ==================== */
+    // =========================================================================
+    // BAŞLATMA
+    // =========================================================================
+    window.addEventListener("hashchange", navigateToHash);
+    window.addEventListener("DOMContentLoaded", () => {
       applyLanguage(currentLang);
-      navigateTo(getRouteFromHash());
-    })();
+      navigateToHash();
+    });
   </script>
 </body>
 </html>
